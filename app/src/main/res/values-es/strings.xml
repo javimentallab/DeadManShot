@@ -265,4 +265,16 @@
     <string name="remaining_m">%d min</string>
     <string name="privacy_policy">Política de privacidad</string>
     <string name="privacy_file">PRIVACY.es.md</string>
+    <string name="err_no_host">No se encuentra el servidor %s. Comprueba que el nombre está bien escrito y que el móvil tiene conexión a internet.</string>
+    <string name="err_no_connect">No se ha podido conectar con %1$s (puerto %2$d). Comprueba la conexión a internet, el servidor y el puerto. Algunas redes y algunos países bloquean ciertos proveedores de correo: si es tu caso, usa otro.</string>
+    <string name="mail_failed_title">El último correo no salió</string>
+    <string name="mail_failed_test">No se pudo enviar la prueba el %1$s: %2$s.</string>
+    <string name="mail_failed_real">No se pudo enviar el correo de aviso el %1$s: %2$s.</string>
+    <string name="mail_failed_todo">Revisa la cuenta de envío en la pestaña Correo y vuelve a enviar una prueba. Mientras no salga bien, puede que tus contactos no reciban el aviso.</string>
+    <string name="mail_untested_title">Falta una prueba de correo</string>
+    <string name="mail_untested_body">Está en funcionamiento, pero todavía no ha salido bien ninguna prueba con la cuenta de envío actual. Envía una a tu dirección y comprueba que llega: si el correo falla cuando haga falta, nadie recibirá el aviso.</string>
+    <string name="mail_test_now">Enviar una prueba</string>
+    <string name="mail_untested_short">Todavía no ha salido bien ninguna prueba con esta cuenta. Envía una antes de fiarte del aviso.</string>
+    <string name="mail_last_failed">Último intento, el %1$s: %2$s</string>
+    <string name="mail_last_ok">El último correo salió bien el %s.</string>
 </resources>

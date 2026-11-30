@@ -265,4 +265,16 @@
     <string name="remaining_m">%d min</string>
     <string name="privacy_policy">Informativa sulla privacy</string>
     <string name="privacy_file">PRIVACY.it.md</string>
+    <string name="err_no_host">Server %s non trovato. Controlla che il nome sia scritto bene e che il telefono sia connesso a Internet.</string>
+    <string name="err_no_connect">Impossibile connettersi a %1$s (porta %2$d). Controlla la connessione a Internet, il server e la porta. Alcune reti e alcuni paesi bloccano certi provider di posta: se è il tuo caso, usane un altro.</string>
+    <string name="mail_failed_title">L’ultima email non è partita</string>
+    <string name="mail_failed_test">Non è stato possibile inviare la prova del %1$s: %2$s.</string>
+    <string name="mail_failed_real">Non è stato possibile inviare l’email di avviso del %1$s: %2$s.</string>
+    <string name="mail_failed_todo">Controlla l’account di invio nella scheda Email e invia di nuovo una prova. Finché non va a buon fine, i tuoi contatti potrebbero non ricevere l’avviso.</string>
+    <string name="mail_untested_title">Manca una prova di invio</string>
+    <string name="mail_untested_body">È in funzione, ma nessuna prova è ancora andata a buon fine con l’account di invio attuale. Inviane una al tuo indirizzo e controlla che arrivi: se l’email non parte quando serve, nessuno riceverà l’avviso.</string>
+    <string name="mail_test_now">Invia una prova</string>
+    <string name="mail_untested_short">Nessuna prova è ancora andata a buon fine con questo account. Inviane una prima di fidarti dell’avviso.</string>
+    <string name="mail_last_failed">Ultimo tentativo, il %1$s: %2$s</string>
+    <string name="mail_last_ok">L’ultima email è partita correttamente il %s.</string>
 </resources>

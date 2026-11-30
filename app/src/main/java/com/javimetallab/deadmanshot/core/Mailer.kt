@@ -50,6 +50,43 @@ object Mailer {
         SendFailure.OTHER -> error
     }
 
+    /**
+     * Like [explain], but also says in words when the server could not be
+     * reached at all, which shows only in the exception's type.
+     */
+    fun describe(context: Context, e: Throwable, smtp: SmtpConfig): String =
+        when (MailHealth.connectionProblem(e)) {
+            ConnectionProblem.NO_HOST -> context.getString(R.string.err_no_host, smtp.host)
+            ConnectionProblem.NO_CONNECTION -> context.getString(R.string.err_no_connect, smtp.host, smtp.port)
+            null -> explain(context, e.message ?: e.javaClass.simpleName)
+        }
+
+    /** How a test went: [error] is the server's own words, for telling login refusals apart. */
+    class TestOutcome(
+        val ok: Boolean,
+        /** The address the test went to. */
+        val to: String,
+        val skipped: List<String>,
+        /** Why it failed, in words for the user. */
+        val reason: String,
+        val error: String,
+    )
+
+    /** Sends a test to the sender's own address and remembers how it went. Call off the main thread. */
+    fun sendTest(context: Context): TestOutcome {
+        val s = Store.snapshot()
+        val to = s.smtp.from.ifBlank { s.smtp.user }
+        return try {
+            val skipped = send(context, s, test = true)
+            Store.recordTest(ok = true, at = System.currentTimeMillis(), error = "", sentWith = s.smtp)
+            TestOutcome(ok = true, to = to, skipped = skipped, reason = "", error = "")
+        } catch (e: Exception) {
+            val reason = describe(context, e, s.smtp)
+            Store.recordTest(ok = false, at = System.currentTimeMillis(), error = reason, sentWith = s.smtp)
+            TestOutcome(ok = false, to = to, skipped = emptyList(), reason = reason, error = e.message ?: e.javaClass.simpleName)
+        }
+    }
+
     /** What is missing before the switch can be trusted to send; empty when ready. */
     fun missing(context: Context, s: Snapshot): List<String> {
         val out = mutableListOf<String>()

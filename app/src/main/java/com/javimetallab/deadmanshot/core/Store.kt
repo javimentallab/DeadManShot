@@ -29,6 +29,8 @@ data class SmtpConfig(
     /** Blank means the same as [user]. */
     val from: String,
     val hasPassword: Boolean,
+    /** Goes up by one each time the password changes; see [MailHealth.accountKey]. */
+    val passwordGen: Long = 0,
 )
 
 data class PulseConfig(
@@ -76,6 +78,8 @@ data class Snapshot(
     val sendState: SendState,
     val sentAt: Long,
     val lastError: String,
+    /** The last test or real email, kept after the switch is reset. */
+    val mail: MailRecord,
     val email: EmailConfig,
     val smtp: SmtpConfig,
     val pulse: PulseConfig,
@@ -117,8 +121,38 @@ object Store {
         _state.value = read()
     }
 
-    /** Upgrades the single-reminder scheme to the multi-reminder one on first run. */
     private fun migrate() {
+        migrateReminders()
+        migrateMailRecord()
+    }
+
+    /**
+     * Versions before the email record (0.9.4 and older): an email that went out
+     * counts as proof the account works, and a real email that is failing right
+     * now stays on record after "I'm OK". Runs once.
+     */
+    private fun migrateMailRecord() {
+        if (prefs.contains(K.MAIL_RECORD_SINCE)) return
+        val s = read()
+        prefs.edit().apply {
+            putLong(K.MAIL_RECORD_SINCE, System.currentTimeMillis())
+            if (s.sentAt > 0) {
+                putString(K.MAIL_OK_KEY, MailHealth.accountKey(s.smtp))
+                putLong(K.MAIL_LAST_AT, s.sentAt)
+                putString(K.MAIL_LAST_KIND, MailKind.REAL.name)
+                putBoolean(K.MAIL_LAST_OK, true)
+            }
+            if (s.timer.firedAt > 0 && s.sendState == SendState.FAILED) {
+                putLong(K.MAIL_LAST_AT, s.timer.firedAt)
+                putString(K.MAIL_LAST_KIND, MailKind.REAL.name)
+                putBoolean(K.MAIL_LAST_OK, false)
+                putString(K.MAIL_LAST_ERROR, s.lastError)
+            }
+        }.apply()
+    }
+
+    /** Upgrades the single-reminder scheme to the multi-reminder one on first run. */
+    private fun migrateReminders() {
         if (!prefs.contains(K.REMINDER_LEGACY)) return
         val legacy = prefs.getLong(K.REMINDER_LEGACY, 0)
         val offsets = if (legacy > 0) listOf(legacy) else emptyList()
@@ -132,6 +166,15 @@ object Store {
     }
 
     private fun read(): Snapshot = with(prefs) {
+        val smtp = SmtpConfig(
+            host = getString(K.HOST, "smtp.gmail.com") ?: "",
+            port = getInt(K.PORT, 465),
+            security = enumValueOrNull<Security>(getString(K.SECURITY, null)) ?: Security.SSL,
+            user = getString(K.USER, "") ?: "",
+            from = getString(K.FROM, "") ?: "",
+            hasPassword = contains(K.PASSWORD),
+            passwordGen = getLong(K.PASSWORD_GEN, 0),
+        )
         Snapshot(
             timer = TimerState(
                 enabled = getBoolean(K.ENABLED, false),
@@ -152,6 +195,13 @@ object Store {
                 ?: SendState.NONE,
             sentAt = getLong(K.SENT_AT, 0),
             lastError = getString(K.LAST_ERROR, "") ?: "",
+            mail = MailRecord(
+                lastAt = getLong(K.MAIL_LAST_AT, 0),
+                lastKind = enumValueOrNull<MailKind>(getString(K.MAIL_LAST_KIND, null)) ?: MailKind.TEST,
+                lastOk = getBoolean(K.MAIL_LAST_OK, false),
+                lastError = getString(K.MAIL_LAST_ERROR, "") ?: "",
+                everOk = MailHealth.everOk(getString(K.MAIL_OK_KEY, null), smtp),
+            ),
             email = EmailConfig(
                 recipients = getString(K.TO, "") ?: "",
                 subject = getString(K.SUBJECT, "") ?: "",
@@ -161,14 +211,7 @@ object Store {
                     List(arr.length()) { arr.getString(it) }
                 } ?: emptyList(),
             ),
-            smtp = SmtpConfig(
-                host = getString(K.HOST, "smtp.gmail.com") ?: "",
-                port = getInt(K.PORT, 465),
-                security = enumValueOrNull<Security>(getString(K.SECURITY, null)) ?: Security.SSL,
-                user = getString(K.USER, "") ?: "",
-                from = getString(K.FROM, "") ?: "",
-                hasPassword = contains(K.PASSWORD),
-            ),
+            smtp = smtp,
             pulse = PulseConfig(
                 enabled = getBoolean(K.PULSE_ENABLED, false),
                 thresholdBpm = getInt(K.PULSE_THRESHOLD, 40),
@@ -294,15 +337,33 @@ object Store {
         putString(K.LAST_ERROR, "")
     }
 
-    fun markSent(now: Long) = edit {
+    /** The real email went out with the account in [sentWith]. */
+    fun markSent(now: Long, sentWith: SmtpConfig) = edit {
         putString(K.SEND_STATE, SendState.SENT.name)
         putLong(K.SENT_AT, now)
         putString(K.LAST_ERROR, "")
+        putMailRecord(MailKind.REAL, ok = true, at = now, error = "", sentWith = sentWith)
     }
 
-    fun markFailed(error: String) = edit {
+    fun markFailed(now: Long, error: String, sentWith: SmtpConfig) = edit {
         putString(K.SEND_STATE, SendState.FAILED.name)
         putString(K.LAST_ERROR, error)
+        putMailRecord(MailKind.REAL, ok = false, at = now, error = error, sentWith = sentWith)
+    }
+
+    /** How a test went. Unlike the switch's own state, this stays until the next attempt. */
+    fun recordTest(ok: Boolean, at: Long, error: String, sentWith: SmtpConfig) = edit {
+        putMailRecord(MailKind.TEST, ok, at, error, sentWith)
+    }
+
+    private fun SharedPreferences.Editor.putMailRecord(
+        kind: MailKind, ok: Boolean, at: Long, error: String, sentWith: SmtpConfig,
+    ) {
+        putLong(K.MAIL_LAST_AT, at)
+        putString(K.MAIL_LAST_KIND, kind.name)
+        putBoolean(K.MAIL_LAST_OK, ok)
+        putString(K.MAIL_LAST_ERROR, if (ok) "" else error)
+        if (ok) putString(K.MAIL_OK_KEY, MailHealth.accountKey(sentWith))
     }
 
     private fun SharedPreferences.Editor.clearFired() {
@@ -330,8 +391,13 @@ object Store {
     fun setUser(v: String) = edit(sync = false) { putString(K.USER, v.trim()) }
     fun setFrom(v: String) = edit(sync = false) { putString(K.FROM, v.trim()) }
 
-    fun setPassword(v: String) = edit(sync = false) {
-        if (v.isEmpty()) remove(K.PASSWORD) else putString(K.PASSWORD, SecretStore.encrypt(v))
+    fun setPassword(v: String) {
+        // A new password has to prove itself with a test; see MailHealth.accountKey.
+        val changed = (password() ?: "") != v
+        edit(sync = false) {
+            if (v.isEmpty()) remove(K.PASSWORD) else putString(K.PASSWORD, SecretStore.encrypt(v))
+            if (changed) putLong(K.PASSWORD_GEN, prefs.getLong(K.PASSWORD_GEN, 0) + 1)
+        }
     }
 
     fun password(): String? = prefs.getString(K.PASSWORD, null)?.let(SecretStore::decrypt)
@@ -437,6 +503,15 @@ object Store {
         putInt(K.PORT, 465)
         putString(K.USER, "me@example.com")
         putString(K.PASSWORD, SecretStore.encrypt("demo"))
+        // A test that went out, so the screenshots show no email warning.
+        putLong(K.MAIL_RECORD_SINCE, now)
+        putLong(K.MAIL_LAST_AT, now - 2 * DAY)
+        putString(K.MAIL_LAST_KIND, MailKind.TEST.name)
+        putBoolean(K.MAIL_LAST_OK, true)
+        putString(
+            K.MAIL_OK_KEY,
+            MailHealth.accountKey(SmtpConfig("smtp.example.com", 465, Security.SSL, "me@example.com", "", true)),
+        )
         putBoolean(K.PULSE_ENABLED, true)
         putInt(K.PULSE_THRESHOLD, 40)
         putString(K.PULSE_EXPORT_URI, "content://demo/Gadgetbridge.db")
@@ -493,6 +568,13 @@ object Store {
         const val USER = "smtp_user"
         const val FROM = "smtp_from"
         const val PASSWORD = "smtp_password"
+        const val PASSWORD_GEN = "smtp_password_gen"
+        const val MAIL_RECORD_SINCE = "mail_record_since"
+        const val MAIL_LAST_AT = "mail_last_at"
+        const val MAIL_LAST_KIND = "mail_last_kind"
+        const val MAIL_LAST_OK = "mail_last_ok"
+        const val MAIL_LAST_ERROR = "mail_last_error"
+        const val MAIL_OK_KEY = "mail_ok_key"
         const val PULSE_ENABLED = "pulse_enabled"
         const val PULSE_THRESHOLD = "pulse_threshold"
         const val PULSE_EXPORT_URI = "pulse_export_uri"

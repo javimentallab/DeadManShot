@@ -273,30 +273,23 @@ private fun AccountCard(s: Snapshot) {
             sending = true
             result = null
             scope.launch {
-                val r = withContext(Dispatchers.IO) {
-                    runCatching { Mailer.send(context, Store.snapshot(), test = true) }
-                }
+                val r = withContext(Dispatchers.IO) { Mailer.sendTest(context) }
                 sending = false
                 val smtp = Store.snapshot().smtp
-                val from = smtp.from.ifBlank { smtp.user }
-                result = r.fold(
-                    onSuccess = { skipped ->
-                        TestResult(
-                            ok = true,
-                            text = context.getString(R.string.test_ok, from) +
-                                if (skipped.isEmpty()) "" else "\n" +
-                                    context.getString(R.string.test_skipped, skipped.joinToString(", ")),
-                        )
-                    },
-                    onFailure = { e ->
-                        val error = e.message ?: e.javaClass.simpleName
-                        TestResult(
-                            ok = false,
-                            text = context.getString(R.string.test_failed, Mailer.explain(context, error)),
-                            guide = Login.provider(smtp.host)?.takeIf { Login.classify(error).isLogin },
-                        )
-                    },
-                )
+                result = if (r.ok) {
+                    TestResult(
+                        ok = true,
+                        text = context.getString(R.string.test_ok, r.to) +
+                            if (r.skipped.isEmpty()) "" else "\n" +
+                                context.getString(R.string.test_skipped, r.skipped.joinToString(", ")),
+                    )
+                } else {
+                    TestResult(
+                        ok = false,
+                        text = context.getString(R.string.test_failed, r.reason),
+                        guide = Login.provider(smtp.host)?.takeIf { Login.classify(r.error).isLogin },
+                    )
+                }
             }
             Unit
         }
@@ -312,6 +305,17 @@ private fun AccountCard(s: Snapshot) {
         result?.let { r ->
             if (r.guide != null) AppPasswordGuide(r.guide, onRetry = sendTest)
             else ResultLine(r.ok, r.text)
+        }
+        // Without a test in this visit, say how the last one went, so a failure is not forgotten.
+        if (result == null && !sending) {
+            val m = s.mail
+            when {
+                m.lastAt > 0 && !m.lastOk -> ResultLine(
+                    false, stringResource(R.string.mail_last_failed, formatWhen(context, m.lastAt), m.lastError),
+                )
+                !m.everOk -> ResultLine(false, stringResource(R.string.mail_untested_short))
+                m.lastAt > 0 -> ResultLine(true, stringResource(R.string.mail_last_ok, formatWhen(context, m.lastAt)))
+            }
         }
     }
 

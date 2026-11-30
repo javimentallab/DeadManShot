@@ -272,4 +272,16 @@
     <string name="remaining_m">%d мин</string>
     <string name="privacy_policy">Политика конфиденциальности</string>
     <string name="privacy_file">PRIVACY.ru.md</string>
+    <string name="err_no_host">Сервер %s не найден. Проверьте, правильно ли написано имя и подключён ли телефон к интернету.</string>
+    <string name="err_no_connect">Не удалось подключиться к %1$s (порт %2$d). Проверьте подключение к интернету, сервер и порт. Некоторые сети и страны блокируют отдельных почтовых провайдеров: если это ваш случай, используйте другого.</string>
+    <string name="mail_failed_title">Последнее письмо не ушло</string>
+    <string name="mail_failed_test">Не удалось отправить тест (%1$s): %2$s.</string>
+    <string name="mail_failed_real">Не удалось отправить письмо-предупреждение (%1$s): %2$s.</string>
+    <string name="mail_failed_todo">Проверьте учётную запись для отправки на вкладке «Почта» и отправьте тест ещё раз. Пока тест не пройдёт, ваши контакты могут не получить предупреждение.</string>
+    <string name="mail_untested_title">Тест почты ещё не прошёл</string>
+    <string name="mail_untested_body">Механизм работает, но с текущей учётной записью для отправки ещё ни один тест не прошёл. Отправьте тест на свой адрес и проверьте, что он пришёл: если письмо не уйдёт, когда это будет нужно, никто не получит предупреждение.</string>
+    <string name="mail_test_now">Отправить тест</string>
+    <string name="mail_untested_short">С этой учётной записью ещё ни один тест не прошёл. Отправьте тест, прежде чем полагаться на предупреждение.</string>
+    <string name="mail_last_failed">Последняя попытка (%1$s): %2$s</string>
+    <string name="mail_last_ok">Последнее письмо успешно ушло: %s.</string>
 </resources>

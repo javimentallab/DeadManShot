@@ -251,4 +251,16 @@
     <string name="remaining_m">%d นาที</string>
     <string name="privacy_policy">นโยบายความเป็นส่วนตัว</string>
     <string name="privacy_file">PRIVACY.th.md</string>
+    <string name="err_no_host">ไม่พบเซิร์ฟเวอร์ %s ตรวจสอบว่าสะกดชื่อถูกต้องและโทรศัพท์เชื่อมต่ออินเทอร์เน็ตอยู่</string>
+    <string name="err_no_connect">เชื่อมต่อกับ %1$s (พอร์ต %2$d) ไม่ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ต เซิร์ฟเวอร์ และพอร์ต บางเครือข่ายและบางประเทศบล็อกผู้ให้บริการอีเมลบางราย หากเป็นกรณีของคุณ ให้ใช้ผู้ให้บริการอื่น</string>
+    <string name="mail_failed_title">อีเมลล่าสุดส่งไม่ออก</string>
+    <string name="mail_failed_test">ส่งอีเมลทดสอบเมื่อ %1$s ไม่ได้: %2$s</string>
+    <string name="mail_failed_real">ส่งอีเมลแจ้งเตือนเมื่อ %1$s ไม่ได้: %2$s</string>
+    <string name="mail_failed_todo">ตรวจสอบบัญชีผู้ส่งในแท็บอีเมล แล้วส่งอีเมลทดสอบอีกครั้ง ตราบใดที่ยังส่งไม่สำเร็จ ผู้ติดต่อของคุณอาจไม่ได้รับการแจ้งเตือน</string>
+    <string name="mail_untested_title">ยังไม่มีอีเมลทดสอบที่สำเร็จ</string>
+    <string name="mail_untested_body">เปิดใช้งานอยู่ แต่ยังไม่มีการทดสอบใดสำเร็จกับบัญชีผู้ส่งปัจจุบัน ส่งอีเมลทดสอบถึงที่อยู่ของคุณและตรวจสอบว่าได้รับ หากอีเมลล้มเหลวเมื่อถึงเวลาจำเป็น จะไม่มีใครได้รับการแจ้งเตือน</string>
+    <string name="mail_test_now">ส่งอีเมลทดสอบ</string>
+    <string name="mail_untested_short">ยังไม่มีการทดสอบใดสำเร็จกับบัญชีนี้ ส่งอีเมลทดสอบก่อนที่จะวางใจการแจ้งเตือน</string>
+    <string name="mail_last_failed">ลองส่งครั้งล่าสุด (%1$s): %2$s</string>
+    <string name="mail_last_ok">อีเมลล่าสุดส่งสำเร็จเมื่อ %s</string>
 </resources>

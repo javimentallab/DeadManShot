@@ -227,12 +227,12 @@ class SendWorker(context: Context, params: WorkerParameters) : CoroutineWorker(c
         }
         try {
             val skipped = Mailer.send(applicationContext, s, test = false)
-            Store.markSent(System.currentTimeMillis())
+            Store.markSent(System.currentTimeMillis(), s.smtp)
             Notifications.showSent(applicationContext, skipped)
             Result.success()
         } catch (e: Exception) {
-            val msg = Mailer.explain(applicationContext, e.message ?: e.javaClass.simpleName)
-            Store.markFailed(msg)
+            val msg = Mailer.describe(applicationContext, e, s.smtp)
+            Store.markFailed(System.currentTimeMillis(), msg, s.smtp)
             Notifications.showFailed(applicationContext, msg.trimEnd('.'))
             Result.retry()
         }

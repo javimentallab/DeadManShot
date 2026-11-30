@@ -258,4 +258,16 @@
     <string name="remaining_m">%d मि.</string>
     <string name="privacy_policy">गोपनीयता नीति</string>
     <string name="privacy_file">PRIVACY.hi.md</string>
+    <string name="err_no_host">सर्वर %s नहीं मिला। जाँचें कि नाम सही लिखा है और फ़ोन इंटरनेट से जुड़ा है।</string>
+    <string name="err_no_connect">%1$s (पोर्ट %2$d) से कनेक्ट नहीं हो सका। इंटरनेट कनेक्शन, सर्वर और पोर्ट जाँचें। कुछ नेटवर्क और देश कुछ ईमेल प्रदाताओं को ब्लॉक करते हैं: अगर आपके साथ ऐसा है, तो कोई दूसरा प्रदाता इस्तेमाल करें।</string>
+    <string name="mail_failed_title">पिछला ईमेल नहीं गया</string>
+    <string name="mail_failed_test">%1$s को टेस्ट नहीं भेजा जा सका: %2$s</string>
+    <string name="mail_failed_real">%1$s को चेतावनी ईमेल नहीं भेजा जा सका: %2$s</string>
+    <string name="mail_failed_todo">ईमेल टैब में भेजने वाला खाता जाँचें और फिर से टेस्ट भेजें। जब तक टेस्ट सफल नहीं होता, हो सकता है आपके संपर्कों को चेतावनी न मिले।</string>
+    <string name="mail_untested_title">अभी तक कोई टेस्ट ईमेल सफल नहीं</string>
+    <string name="mail_untested_body">यह चालू है, लेकिन मौजूदा भेजने वाले खाते से अभी तक कोई टेस्ट सफल नहीं हुआ। अपने पते पर एक टेस्ट भेजें और देखें कि वह पहुँचता है: अगर ज़रूरत के समय ईमेल विफल हुआ, तो किसी को चेतावनी नहीं मिलेगी।</string>
+    <string name="mail_test_now">टेस्ट भेजें</string>
+    <string name="mail_untested_short">इस खाते से अभी तक कोई टेस्ट सफल नहीं हुआ। चेतावनी पर भरोसा करने से पहले एक भेजें।</string>
+    <string name="mail_last_failed">पिछली कोशिश, %1$s: %2$s</string>
+    <string name="mail_last_ok">पिछला ईमेल %s को सफलतापूर्वक गया।</string>
 </resources>

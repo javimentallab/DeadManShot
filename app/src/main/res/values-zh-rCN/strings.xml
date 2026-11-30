@@ -251,4 +251,16 @@
     <string name="remaining_m">%d分钟</string>
     <string name="privacy_policy">隐私政策</string>
     <string name="privacy_file">PRIVACY.zh-CN.md</string>
+    <string name="err_no_host">找不到服务器 %s。请检查名称是否拼写正确，以及手机是否已连接互联网。</string>
+    <string name="err_no_connect">无法连接到 %1$s（端口 %2$d）。请检查网络连接、服务器和端口。某些网络和国家/地区会屏蔽部分邮件服务商；如果你遇到这种情况，请换用其他服务商。</string>
+    <string name="mail_failed_title">上一封邮件未能发出</string>
+    <string name="mail_failed_test">%1$s 的测试邮件未能发送：%2$s</string>
+    <string name="mail_failed_real">%1$s 的警报邮件未能发送：%2$s</string>
+    <string name="mail_failed_todo">请在“邮件”标签页中检查发件账户，然后重新发送一封测试邮件。在测试成功之前，你的联系人可能收不到警报。</string>
+    <string name="mail_untested_title">测试邮件尚未成功</string>
+    <string name="mail_untested_body">开关已在运行，但使用当前发件账户的测试还没有成功过。请向你自己的地址发送一封测试邮件并确认能收到：如果需要时邮件发送失败，没有人会收到警报。</string>
+    <string name="mail_test_now">发送测试邮件</string>
+    <string name="mail_untested_short">使用此账户的测试还没有成功过。在依赖警报之前，请先发送一封测试邮件。</string>
+    <string name="mail_last_failed">上次尝试（%1$s）：%2$s</string>
+    <string name="mail_last_ok">上一封邮件已于 %s 成功发出。</string>
 </resources>

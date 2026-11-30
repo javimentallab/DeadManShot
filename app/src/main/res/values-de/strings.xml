@@ -258,4 +258,16 @@
     <string name="remaining_m">%d Min.</string>
     <string name="privacy_policy">Datenschutzerklärung</string>
     <string name="privacy_file">PRIVACY.de.md</string>
+    <string name="err_no_host">Der Server %s wurde nicht gefunden. Prüfe, ob der Name richtig geschrieben ist und das Handy mit dem Internet verbunden ist.</string>
+    <string name="err_no_connect">Keine Verbindung zu %1$s (Port %2$d). Prüfe die Internetverbindung, den Server und den Port. Manche Netze und Länder sperren bestimmte E-Mail-Anbieter: Wenn das bei dir der Fall ist, nimm einen anderen.</string>
+    <string name="mail_failed_title">Letzte E-Mail nicht gesendet</string>
+    <string name="mail_failed_test">Der Test am %1$s konnte nicht gesendet werden: %2$s.</string>
+    <string name="mail_failed_real">Die Warn-E-Mail am %1$s konnte nicht gesendet werden: %2$s.</string>
+    <string name="mail_failed_todo">Prüfe das Absenderkonto im Tab „E-Mail“ und sende erneut einen Test. Solange das nicht klappt, bekommen deine Kontakte die Warnung womöglich nicht.</string>
+    <string name="mail_untested_title">Noch keine Test-E-Mail</string>
+    <string name="mail_untested_body">Der Schalter ist aktiv, aber mit dem aktuellen Absenderkonto wurde noch kein Test erfolgreich gesendet. Sende einen an deine eigene Adresse und prüfe, ob er ankommt: Wenn die E-Mail im Ernstfall scheitert, bekommt niemand die Warnung.</string>
+    <string name="mail_test_now">Test senden</string>
+    <string name="mail_untested_short">Mit diesem Konto wurde noch kein Test erfolgreich gesendet. Sende einen, bevor du dich auf die Warnung verlässt.</string>
+    <string name="mail_last_failed">Letzter Versuch am %1$s: %2$s</string>
+    <string name="mail_last_ok">Die letzte E-Mail wurde am %s erfolgreich gesendet.</string>
 </resources>

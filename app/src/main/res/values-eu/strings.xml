@@ -258,4 +258,16 @@
     <string name="remaining_m">%d min</string>
     <string name="privacy_policy">Pribatutasun-politika</string>
     <string name="privacy_file">PRIVACY.eu.md</string>
+    <string name="err_no_host">Ez da %s zerbitzaria aurkitu. Egiaztatu izena ondo idatzita dagoela eta mugikorrak Interneteko konexioa duela.</string>
+    <string name="err_no_connect">Ezin izan da %1$s zerbitzariarekin konektatu (%2$d ataka). Egiaztatu Interneteko konexioa, zerbitzaria eta ataka. Sare eta herrialde batzuek posta-hornitzaile jakin batzuk blokeatzen dituzte: hala bada, erabili beste bat.</string>
+    <string name="mail_failed_title">Azken mezua ez da bidali</string>
+    <string name="mail_failed_test">%1$s: ezin izan da proba bidali. %2$s.</string>
+    <string name="mail_failed_real">%1$s: ezin izan da abisu-mezua bidali. %2$s.</string>
+    <string name="mail_failed_todo">Berrikusi bidaltzeko kontua Posta fitxan eta bidali berriro proba bat. Ondo atera arte, baliteke zure kontaktuek abisua ez jasotzea.</string>
+    <string name="mail_untested_title">Posta-proba bat falta da</string>
+    <string name="mail_untested_body">Martxan dago, baina oraindik ez da proba bat ere ondo atera uneko bidaltzeko kontuarekin. Bidali bat zure helbidera eta egiaztatu iristen dela: behar denean mezuak huts egiten badu, inork ez du abisua jasoko.</string>
+    <string name="mail_test_now">Bidali proba bat</string>
+    <string name="mail_untested_short">Oraindik ez da proba bat ere ondo atera kontu honekin. Bidali bat abisuaz fidatu aurretik.</string>
+    <string name="mail_last_failed">Azken saiakera, %1$s: %2$s</string>
+    <string name="mail_last_ok">Azken mezua ondo bidali zen: %s.</string>
 </resources>

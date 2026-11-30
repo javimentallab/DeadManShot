@@ -266,4 +266,16 @@
     <string name="remaining_m">%d min</string>
     <string name="privacy_policy">Privacy policy</string>
     <string name="privacy_file">PRIVACY.md</string>
+    <string name="err_no_host">The server %s could not be found. Check that its name is spelt right and that the phone is online.</string>
+    <string name="err_no_connect">Could not connect to %1$s (port %2$d). Check the internet connection, the server and the port. Some networks and countries block certain email providers: if that is your case, use another one.</string>
+    <string name="mail_failed_title">The last email did not go out</string>
+    <string name="mail_failed_test">The test on %1$s could not be sent: %2$s.</string>
+    <string name="mail_failed_real">The alert email on %1$s could not be sent: %2$s.</string>
+    <string name="mail_failed_todo">Check the sending account in the Email tab and send a test again. Until one goes out, your contacts may not get the alert.</string>
+    <string name="mail_untested_title">No test email yet</string>
+    <string name="mail_untested_body">It is running, but no test has gone out yet with the current sending account. Send one to your own address and check that it arrives: if the email fails when it matters, nobody will get the alert.</string>
+    <string name="mail_test_now">Send a test</string>
+    <string name="mail_untested_short">No test has gone out yet with this account. Send one before relying on the alert.</string>
+    <string name="mail_last_failed">Last attempt, on %1$s: %2$s</string>
+    <string name="mail_last_ok">The last email went out fine on %s.</string>
 </resources>

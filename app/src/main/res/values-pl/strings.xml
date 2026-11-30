@@ -272,4 +272,16 @@
     <string name="remaining_m">%d min</string>
     <string name="privacy_policy">Polityka prywatności</string>
     <string name="privacy_file">PRIVACY.pl.md</string>
+    <string name="err_no_host">Nie znaleziono serwera %s. Sprawdź, czy nazwa jest poprawnie wpisana i czy telefon ma połączenie z internetem.</string>
+    <string name="err_no_connect">Nie udało się połączyć z %1$s (port %2$d). Sprawdź połączenie z internetem, serwer i port. Niektóre sieci i kraje blokują wybranych dostawców poczty: jeśli tak jest u ciebie, użyj innego.</string>
+    <string name="mail_failed_title">Ostatni e-mail nie został wysłany</string>
+    <string name="mail_failed_test">Nie udało się wysłać testu (%1$s): %2$s.</string>
+    <string name="mail_failed_real">Nie udało się wysłać e-maila z ostrzeżeniem (%1$s): %2$s.</string>
+    <string name="mail_failed_todo">Sprawdź konto nadawcze na karcie E-mail i wyślij test ponownie. Dopóki się nie uda, twoje kontakty mogą nie dostać ostrzeżenia.</string>
+    <string name="mail_untested_title">Brak udanego testu e-maila</string>
+    <string name="mail_untested_body">Czuwak działa, ale z obecnym kontem nadawczym żaden test jeszcze się nie udał. Wyślij test na swój adres i sprawdź, czy dochodzi: jeśli e-mail zawiedzie, gdy będzie potrzebny, nikt nie dostanie ostrzeżenia.</string>
+    <string name="mail_test_now">Wyślij test</string>
+    <string name="mail_untested_short">Z tym kontem żaden test jeszcze się nie udał. Wyślij go, zanim zaufasz ostrzeżeniu.</string>
+    <string name="mail_last_failed">Ostatnia próba (%1$s): %2$s</string>
+    <string name="mail_last_ok">Ostatni e-mail został wysłany poprawnie: %s.</string>
 </resources>

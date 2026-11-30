@@ -265,4 +265,16 @@
     <string name="remaining_m">%d min</string>
     <string name="privacy_policy">Politique de confidentialité</string>
     <string name="privacy_file">PRIVACY.fr.md</string>
+    <string name="err_no_host">Serveur %s introuvable. Vérifiez que son nom est bien écrit et que le téléphone est connecté à Internet.</string>
+    <string name="err_no_connect">Impossible de se connecter à %1$s (port %2$d). Vérifiez la connexion Internet, le serveur et le port. Certains réseaux et certains pays bloquent des fournisseurs de messagerie : si c’est votre cas, utilisez-en un autre.</string>
+    <string name="mail_failed_title">Le dernier e-mail n’est pas parti</string>
+    <string name="mail_failed_test">Le test du %1$s n’a pas pu être envoyé : %2$s.</string>
+    <string name="mail_failed_real">L’e-mail d’alerte du %1$s n’a pas pu être envoyé : %2$s.</string>
+    <string name="mail_failed_todo">Vérifiez le compte d’envoi dans l’onglet E-mail et renvoyez un test. Tant qu’aucun ne part, vos contacts risquent de ne pas recevoir l’alerte.</string>
+    <string name="mail_untested_title">Aucun e-mail de test réussi</string>
+    <string name="mail_untested_body">L’interrupteur est en marche, mais aucun test n’est encore parti avec le compte d’envoi actuel. Envoyez-en un à votre propre adresse et vérifiez qu’il arrive : si l’e-mail échoue le moment venu, personne ne recevra l’alerte.</string>
+    <string name="mail_test_now">Envoyer un test</string>
+    <string name="mail_untested_short">Aucun test n’est encore parti avec ce compte. Envoyez-en un avant de vous fier à l’alerte.</string>
+    <string name="mail_last_failed">Dernière tentative, le %1$s : %2$s</string>
+    <string name="mail_last_ok">Le dernier e-mail est bien parti le %s.</string>
 </resources>

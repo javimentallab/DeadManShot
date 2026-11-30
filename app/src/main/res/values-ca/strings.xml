@@ -265,4 +265,16 @@
     <string name="remaining_m">%d min</string>
     <string name="privacy_policy">Política de privadesa</string>
     <string name="privacy_file">PRIVACY.ca.md</string>
+    <string name="err_no_host">No es troba el servidor %s. Comprova que el nom està ben escrit i que el mòbil té connexió a internet.</string>
+    <string name="err_no_connect">No s\'ha pogut connectar amb %1$s (port %2$d). Comprova la connexió a internet, el servidor i el port. Algunes xarxes i alguns països bloquegen certs proveïdors de correu: si és el teu cas, fes-ne servir un altre.</string>
+    <string name="mail_failed_title">L\'últim correu no ha sortit</string>
+    <string name="mail_failed_test">No s\'ha pogut enviar la prova el %1$s: %2$s.</string>
+    <string name="mail_failed_real">No s\'ha pogut enviar el correu d\'avís el %1$s: %2$s.</string>
+    <string name="mail_failed_todo">Revisa el compte d\'enviament a la pestanya Correu i torna a enviar una prova. Mentre no surti bé, pot ser que els teus contactes no rebin l\'avís.</string>
+    <string name="mail_untested_title">Falta una prova de correu</string>
+    <string name="mail_untested_body">Està en funcionament, però encara no ha sortit bé cap prova amb el compte d\'enviament actual. Envia\'n una a la teva adreça i comprova que arriba: si el correu falla quan calgui, ningú no rebrà l\'avís.</string>
+    <string name="mail_test_now">Envia una prova</string>
+    <string name="mail_untested_short">Encara no ha sortit bé cap prova amb aquest compte. Envia\'n una abans de refiar-te de l\'avís.</string>
+    <string name="mail_last_failed">Últim intent, el %1$s: %2$s</string>
+    <string name="mail_last_ok">L\'últim correu va sortir bé el %s.</string>
 </resources>

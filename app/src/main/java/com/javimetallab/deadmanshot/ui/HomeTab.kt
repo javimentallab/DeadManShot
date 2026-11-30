@@ -42,6 +42,7 @@ import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.Send
 import androidx.compose.material.icons.filled.Bolt
 import androidx.compose.material.icons.filled.Email
 import androidx.compose.material.icons.filled.Error
@@ -54,6 +55,7 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -67,6 +69,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -81,12 +84,18 @@ import androidx.compose.ui.unit.dp
 import com.javimetallab.deadmanshot.R
 import com.javimetallab.deadmanshot.core.Engine
 import com.javimetallab.deadmanshot.core.FireReason
+import com.javimetallab.deadmanshot.core.MailHealth
+import com.javimetallab.deadmanshot.core.MailKind
+import com.javimetallab.deadmanshot.core.MailWarning
 import com.javimetallab.deadmanshot.core.Mailer
 import com.javimetallab.deadmanshot.core.SendState
 import com.javimetallab.deadmanshot.core.Snapshot
 import com.javimetallab.deadmanshot.core.Status
 import com.javimetallab.deadmanshot.core.Store
 import com.javimetallab.deadmanshot.core.Timing
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 private val PAUSE_OPTIONS = listOf(
     1, 2, 4, 8, 12, 24, 48, 72, 7 * 24, 14 * 24, 30 * 24
@@ -121,6 +130,7 @@ fun HomeTab(
         verticalArrangement = Arrangement.spacedBy(16.dp),
     ) {
         StatusCard(s, status, now, askNotifications, openEmail)
+        MailCard(s, status, openEmail)
         CheckInSection(s, status)
         PermissionsCard(permissionsTick, askNotifications)
         TimingCard(s)
@@ -305,6 +315,82 @@ private fun StatusCard(
                 showPause = false
             },
         )
+    }
+}
+
+/**
+ * Says so when the last email (test or real) did not go out, or when the switch
+ * is on and no email has gone out yet with the current account, with a test
+ * button right there. Nothing at all when the email is known to work.
+ */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun MailCard(s: Snapshot, status: Status, openEmail: () -> Unit) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    var sending by remember { mutableStateOf(false) }
+    // A test sent from here that went out: shown until Home is left, then the card goes.
+    var sentTo by remember { mutableStateOf<String?>(null) }
+    val warning = MailHealth.warning(
+        s.mail, switchOn = s.timer.enabled,
+        statusShowsFailure = status is Status.Fired && s.sendState == SendState.FAILED,
+    )
+    if (warning == null && sentTo == null) return
+
+    val title = when (warning) {
+        is MailWarning.LastFailed -> stringResource(R.string.mail_failed_title)
+        MailWarning.NeverTested -> stringResource(R.string.mail_untested_title)
+        null -> stringResource(R.string.account_title)
+    }
+    Section(title) {
+        when (warning) {
+            is MailWarning.LastFailed -> {
+                ResultLine(
+                    false,
+                    stringResource(
+                        if (warning.kind == MailKind.TEST) R.string.mail_failed_test else R.string.mail_failed_real,
+                        formatWhen(context, warning.at), warning.reason.trimEnd('.'),
+                    ),
+                )
+                Text(stringResource(R.string.mail_failed_todo), style = MaterialTheme.typography.bodyMedium)
+            }
+            MailWarning.NeverTested -> ResultLine(false, stringResource(R.string.mail_untested_body))
+            null -> Unit
+        }
+        sentTo?.let { ResultLine(true, stringResource(R.string.test_ok, it)) }
+        if (warning != null) {
+            FlowRow(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                Button(
+                    enabled = !sending,
+                    onClick = {
+                        sending = true
+                        sentTo = null
+                        scope.launch {
+                            val r = withContext(Dispatchers.IO) { Mailer.sendTest(context) }
+                            sending = false
+                            // A failure shows itself: the record changes and the card says why.
+                            if (r.ok) sentTo = r.to
+                        }
+                    },
+                ) {
+                    if (sending) {
+                        CircularProgressIndicator(Modifier.size(18.dp), strokeWidth = 2.dp)
+                    } else {
+                        Icon(Icons.AutoMirrored.Filled.Send, contentDescription = null)
+                    }
+                    Spacer(Modifier.width(8.dp))
+                    Text(stringResource(R.string.mail_test_now))
+                }
+                OutlinedButton(onClick = openEmail) {
+                    Icon(Icons.Filled.Email, contentDescription = null)
+                    Spacer(Modifier.width(8.dp))
+                    Text(stringResource(R.string.send_failed_fix))
+                }
+            }
+        }
     }
 }
 

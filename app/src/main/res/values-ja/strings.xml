@@ -251,4 +251,16 @@
     <string name="remaining_m">%d分</string>
     <string name="privacy_policy">プライバシーポリシー</string>
     <string name="privacy_file">PRIVACY.ja.md</string>
+    <string name="err_no_host">サーバー %s が見つかりません。名前のつづりと、スマートフォンがインターネットに接続されているかを確認してください。</string>
+    <string name="err_no_connect">%1$s（ポート %2$d）に接続できませんでした。インターネット接続、サーバー、ポートを確認してください。一部のネットワークや国では特定のメールサービスがブロックされています。その場合は別のサービスを使ってください。</string>
+    <string name="mail_failed_title">前回のメールは未送信</string>
+    <string name="mail_failed_test">%1$s のテストを送信できませんでした：%2$s</string>
+    <string name="mail_failed_real">%1$s の通知メールを送信できませんでした：%2$s</string>
+    <string name="mail_failed_todo">「メール」タブで送信アカウントを確認し、もう一度テストを送信してください。成功するまでは、連絡先に通知が届かないおそれがあります。</string>
+    <string name="mail_untested_title">テストがまだ成功していません</string>
+    <string name="mail_untested_body">稼働中ですが、現在の送信アカウントではまだテストが一度も成功していません。自分のアドレスにテストを送り、届くことを確認してください。いざというときにメールが失敗すると、誰にも通知が届きません。</string>
+    <string name="mail_test_now">テストを送信</string>
+    <string name="mail_untested_short">このアカウントではまだテストが成功していません。通知を当てにする前に、一度送信してください。</string>
+    <string name="mail_last_failed">前回の試行（%1$s）：%2$s</string>
+    <string name="mail_last_ok">前回のメールは %s に正常に送信されました。</string>
 </resources>

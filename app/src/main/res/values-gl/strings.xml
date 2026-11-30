@@ -258,4 +258,16 @@
     <string name="remaining_m">%d min</string>
     <string name="privacy_policy">Política de privacidade</string>
     <string name="privacy_file">PRIVACY.gl.md</string>
+    <string name="err_no_host">Non se atopa o servidor %s. Comproba que o nome está ben escrito e que o móbil ten conexión a internet.</string>
+    <string name="err_no_connect">Non se puido conectar con %1$s (porto %2$d). Comproba a conexión a internet, o servidor e o porto. Algunhas redes e algúns países bloquean certos provedores de correo: se é o teu caso, usa outro.</string>
+    <string name="mail_failed_title">O último correo non saíu</string>
+    <string name="mail_failed_test">Non se puido enviar a proba o %1$s: %2$s.</string>
+    <string name="mail_failed_real">Non se puido enviar o correo de aviso o %1$s: %2$s.</string>
+    <string name="mail_failed_todo">Revisa a conta de envío na lapela Correo e volve enviar unha proba. Mentres non saia ben, pode que os teus contactos non reciban o aviso.</string>
+    <string name="mail_untested_title">Falta unha proba de correo</string>
+    <string name="mail_untested_body">Está en funcionamento, pero aínda non saíu ben ningunha proba coa conta de envío actual. Envía unha ao teu enderezo e comproba que chega: se o correo falla cando faga falta, ninguén recibirá o aviso.</string>
+    <string name="mail_test_now">Enviar unha proba</string>
+    <string name="mail_untested_short">Aínda non saíu ben ningunha proba con esta conta. Envía unha antes de fiarte do aviso.</string>
+    <string name="mail_last_failed">Último intento, o %1$s: %2$s</string>
+    <string name="mail_last_ok">O último correo saíu ben o %s.</string>
 </resources>

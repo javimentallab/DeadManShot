@@ -272,4 +272,16 @@
     <string name="remaining_m">%d хв</string>
     <string name="privacy_policy">Політика конфіденційності</string>
     <string name="privacy_file">PRIVACY.uk.md</string>
+    <string name="err_no_host">Сервер %s не знайдено. Перевірте, чи правильно написано назву і чи підключено телефон до інтернету.</string>
+    <string name="err_no_connect">Не вдалося підключитися до %1$s (порт %2$d). Перевірте підключення до інтернету, сервер і порт. Деякі мережі та країни блокують окремих поштових провайдерів: якщо це ваш випадок, скористайтеся іншим.</string>
+    <string name="mail_failed_title">Останній лист не надіслано</string>
+    <string name="mail_failed_test">Не вдалося надіслати тест (%1$s): %2$s.</string>
+    <string name="mail_failed_real">Не вдалося надіслати лист-попередження (%1$s): %2$s.</string>
+    <string name="mail_failed_todo">Перевірте обліковий запис для надсилання на вкладці «Пошта» і надішліть тест ще раз. Доки тест не пройде, ваші контакти можуть не отримати попередження.</string>
+    <string name="mail_untested_title">Тестовий лист ще не пройшов</string>
+    <string name="mail_untested_body">Механізм працює, але з поточним обліковим записом для надсилання ще жоден тест не пройшов. Надішліть тест на свою адресу й перевірте, що він прийшов: якщо лист не піде, коли це буде потрібно, ніхто не отримає попередження.</string>
+    <string name="mail_test_now">Надіслати тест</string>
+    <string name="mail_untested_short">З цим обліковим записом ще жоден тест не пройшов. Надішліть тест, перш ніж покладатися на попередження.</string>
+    <string name="mail_last_failed">Остання спроба (%1$s): %2$s</string>
+    <string name="mail_last_ok">Останній лист успішно надіслано: %s.</string>
 </resources>

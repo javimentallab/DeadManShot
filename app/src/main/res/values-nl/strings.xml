@@ -258,4 +258,16 @@
     <string name="remaining_m">%d min</string>
     <string name="privacy_policy">Privacybeleid</string>
     <string name="privacy_file">PRIVACY.nl.md</string>
+    <string name="err_no_host">Server %s niet gevonden. Controleer of de naam goed gespeld is en of de telefoon verbinding met internet heeft.</string>
+    <string name="err_no_connect">Kan geen verbinding maken met %1$s (poort %2$d). Controleer de internetverbinding, de server en de poort. Sommige netwerken en landen blokkeren bepaalde e-mailproviders: als dat bij jou zo is, gebruik dan een andere.</string>
+    <string name="mail_failed_title">De laatste e-mail is niet verstuurd</string>
+    <string name="mail_failed_test">De test van %1$s kon niet worden verstuurd: %2$s.</string>
+    <string name="mail_failed_real">De waarschuwingsmail van %1$s kon niet worden verstuurd: %2$s.</string>
+    <string name="mail_failed_todo">Controleer het verzendaccount op het tabblad E-mail en stuur opnieuw een test. Zolang die niet lukt, krijgen je contacten de waarschuwing misschien niet.</string>
+    <string name="mail_untested_title">Nog geen geslaagde testmail</string>
+    <string name="mail_untested_body">De schakelaar staat aan, maar met het huidige verzendaccount is nog geen test gelukt. Stuur er een naar je eigen adres en controleer of hij aankomt: als de e-mail mislukt wanneer het erop aankomt, krijgt niemand de waarschuwing.</string>
+    <string name="mail_test_now">Test sturen</string>
+    <string name="mail_untested_short">Met dit account is nog geen test gelukt. Stuur er een voordat je op de waarschuwing vertrouwt.</string>
+    <string name="mail_last_failed">Laatste poging, op %1$s: %2$s</string>
+    <string name="mail_last_ok">De laatste e-mail is goed verstuurd op %s.</string>
 </resources>
