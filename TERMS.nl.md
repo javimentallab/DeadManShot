@@ -1,12 +1,12 @@
 # Algemene gebruiksvoorwaarden — DeadManShot (via Google Play gedistribueerde versie)
 
-*Laatst bijgewerkt: 8 november 2026*
+*Laatst bijgewerkt: 1 december 2026*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
 **1. Identificatie van de Aanbieder.** De applicatie DeadManShot (de “App”) wordt op Google Play aangeboden door Javier Comyn Pérez, met adres te calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (de “Aanbieder”). Elke mededeling met betrekking tot deze voorwaarden kan aan de Aanbieder worden gericht via jotacomyn@gmail.com of via https://github.com/javimentallab/DeadManShot/issues.
 
-**2. Voorwerp en licentie.** Deze voorwaarden regelen het gebruik van de via Google Play gedistribueerde App. De aanschaf ervan verleent de Gebruiker een gebruikslicentie, tegen eenmalige betaling, op zijn apparaten en onder de voorwaarden die Google Play toestaat. De broncode van de App wordt afzonderlijk gedistribueerd onder de licentie PolyForm Noncommercial 1.0.0; deze voorwaarden zijn uitsluitend van toepassing op de via Google Play gedistribueerde versie.
+**2. Voorwerp en licentie.** Deze voorwaarden regelen het gebruik van de via Google Play gedistribueerde App. De aanschaf ervan verleent de Gebruiker een gebruikslicentie, tegen eenmalige betaling, op zijn apparaten en onder de voorwaarden die Google Play toestaat. De broncode van de App wordt afzonderlijk gedistribueerd onder de licentie PolyForm Noncommercial 1.0.0. De aanschaf van de App verleent geen rechten op de broncode ervan. Deze voorwaarden zijn uitsluitend van toepassing op de via Google Play gedistribueerde versie.
 
 **3. Werking en technische beperkingen.** De App verzendt de e-mail en voert de door de Gebruiker ingestelde acties uit wanneer deze niet binnen de gekozen termijn bevestigt of, indien hij de functie *Hartslag* inschakelt, wanneer de metingen van het horloge een hartslag onder de drempelwaarde aangeven of niet langer worden ontvangen. De werking ervan hangt af van factoren buiten de invloedssfeer van de Aanbieder, zoals het Android-systeem en het batterijbeheer van het apparaat; de netwerkverbinding; de mailserver van de Gebruiker; het horloge, dat compatibel moet zijn met de applicatie Gadgetbridge en daaraan gekoppeld moet zijn; en de toegang tot de computer van de Gebruiker. Daardoor kan de App met vertraging of in het geheel niet optreden, en ook optreden wanneer de Gebruiker dat niet wenst, bijvoorbeeld indien hij vergeet te bevestigen. De App mag niet worden gebruikt als enig middel om in een noodsituatie hulp in te roepen.
 
