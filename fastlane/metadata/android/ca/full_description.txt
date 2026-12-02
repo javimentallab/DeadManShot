@@ -2,7 +2,7 @@
 <ul>
 <li><b>Confirmació diària</b>: tria l'interval, de 10 minuts a 3 dies, i tants recordatoris com vulguis abans del termini. Cada recordatori porta el seu propi botó «Estic bé». La pots posar en pausa una hora o un mes quan calgui.</li>
 <li><b>Pols</b> (opcional): amb un rellotge vinculat a Gadgetbridge, salta si el pols es queda per sota d'un llindar o si el rellotge deixa d'enviar-lo. Abans sempre sona una alarma i tens deu minuts per respondre.</li>
-<li><b>Correu</b>: destinataris, assumpte, text i adjunts, enviat des del teu propi compte per SMTP amb TLS. Configuració ja preparada per a Gmail, Yahoo, iCloud i Proton Mail, i un botó per enviar-te una prova.</li>
+<li><b>Correu</b>: destinataris, assumpte, text i adjunts, enviat des del teu propi compte per SMTP amb TLS. Configuració ja preparada per a Gmail, Yahoo, iCloud i Proton Mail, i un botó per enviar-te una prova. Inici avisa si encara no ha sortit bé cap prova o si l'últim correu no ha sortit, i diu per què.</li>
 <li><b>El teu ordinador</b>, Windows o Linux, per SSH: encendre'l amb Wake on LAN, executar una ordre teva, destruir una clau de xifratge o esborrar a fons una carpeta (cinc passades, escrites a sobre) i apagar-lo.</li>
 </ul>
 <p>Les accions destructives van protegides: es rebutgen les arrels de disc, les carpetes d'usuari senceres i les del sistema; els enllaços no se segueixen; el que no es pugui sobreescriure es deixa on és i s'avisa; i el resultat de cada acció arriba com a notificació. El botó «Dispara ara (prova)» permet provar abans tota la cadena sense risc.</p>
