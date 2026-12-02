@@ -27,7 +27,7 @@ Se o Usuario activa a función *Pulso*, a Aplicación le as últimas medicións 
 
 ## 5. Datos almacenados no dispositivo
 
-A Aplicación almacena no almacenamento privado do dispositivo: os axustes do prazo; o correo (destinatarios, asunto, texto e lista de ficheiros adxuntos); a conta de envío; os datos do ordenador (enderezos, rutas, comando e usuario SSH); a pegada do servidor SSH, e a última medición de frecuencia cardíaca. Os contrasinais do correo e de SSH almacénanse cifrados cunha chave que non sae nunca do Android Keystore. Os ficheiros adxuntos non se copian: a Aplicación conserva unicamente o permiso para lelos na súa localización. A copia de seguranza da Aplicación está desactivada e non se activará, polo que ningún destes datos sae do dispositivo nas copias de seguranza de Android. A desinstalación da Aplicación elimínaos todos.
+A Aplicación almacena no almacenamento privado do dispositivo: os axustes do prazo; o correo (destinatarios, asunto, texto e lista de ficheiros adxuntos); a conta de envío; o resultado do último envío, coa súa data, o seu tipo (proba ou correo de aviso), se se realizou con éxito e, en caso contrario, o motivo do erro; os datos do ordenador (enderezos, rutas, comando e usuario SSH); a pegada do servidor SSH, e a última medición de frecuencia cardíaca. Os contrasinais do correo e de SSH almacénanse cifrados cunha chave que non sae nunca do Android Keystore. Os ficheiros adxuntos non se copian: a Aplicación conserva unicamente o permiso para lelos na súa localización. A copia de seguranza da Aplicación está desactivada e non se activará, polo que ningún destes datos sae do dispositivo nas copias de seguranza de Android. A desinstalación da Aplicación elimínaos todos.
 
 ## 6. Permisos
 

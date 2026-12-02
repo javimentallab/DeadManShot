@@ -27,7 +27,7 @@ If the User enables the *Pulse* function, the App reads the latest heart-rate re
 
 ## 5. Data stored on the device
 
-The App stores in the device's private storage: the deadline settings; the email (recipients, subject, text and the list of attached files); the sending account; the computer details (addresses, paths, command and SSH user); the fingerprint of the SSH server; and the latest heart-rate reading. The mail and SSH passwords are stored encrypted with a key that never leaves the Android Keystore. Attached files are not copied: the App only keeps permission to read them where they are. The App's backup is disabled and will not be enabled, so none of these data leave the device in Android backups. Uninstalling the App deletes them all.
+The App stores in the device's private storage: the deadline settings; the email (recipients, subject, text and the list of attached files); the sending account; the result of the last send, with its date, its type (test or alert email), whether it succeeded and, if not, the reason for the error; the computer details (addresses, paths, command and SSH user); the fingerprint of the SSH server; and the latest heart-rate reading. The mail and SSH passwords are stored encrypted with a key that never leaves the Android Keystore. Attached files are not copied: the App only keeps permission to read them where they are. The App's backup is disabled and will not be enabled, so none of these data leave the device in Android backups. Uninstalling the App deletes them all.
 
 ## 6. Permissions
 

@@ -27,7 +27,7 @@ Se l'Utente attiva la funzione *Battito*, l'App legge le ultime misurazioni dell
 
 ## 5. Dati conservati sul dispositivo
 
-L'App conserva nello spazio di archiviazione privato del dispositivo: le impostazioni della scadenza; l'e-mail (destinatari, oggetto, testo ed elenco dei file allegati); l'account di invio; i dati del computer (indirizzi, percorsi, comando e utente SSH); l'impronta del server SSH e l'ultima misurazione della frequenza cardiaca. Le password della posta e di SSH sono conservate cifrate con una chiave che non lascia mai l'Android Keystore. I file allegati non sono copiati: l'App conserva unicamente l'autorizzazione a leggerli nella loro posizione. Il backup dell'App è disattivato e non sarà attivato, pertanto nessuno di tali dati lascia il dispositivo nei backup di Android. La disinstallazione dell'App li cancella tutti.
+L'App conserva nello spazio di archiviazione privato del dispositivo: le impostazioni della scadenza; l'e-mail (destinatari, oggetto, testo ed elenco dei file allegati); l'account di invio; l'esito dell'ultimo invio, con la relativa data, il tipo (prova o e-mail di avviso), se è andato a buon fine e, in caso contrario, il motivo dell'errore; i dati del computer (indirizzi, percorsi, comando e utente SSH); l'impronta del server SSH e l'ultima misurazione della frequenza cardiaca. Le password della posta e di SSH sono conservate cifrate con una chiave che non lascia mai l'Android Keystore. I file allegati non sono copiati: l'App conserva unicamente l'autorizzazione a leggerli nella loro posizione. Il backup dell'App è disattivato e non sarà attivato, pertanto nessuno di tali dati lascia il dispositivo nei backup di Android. La disinstallazione dell'App li cancella tutti.
 
 ## 6. Autorizzazioni
 
