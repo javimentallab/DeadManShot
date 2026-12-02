@@ -14,11 +14,15 @@ as you choose. If you stop, or if your watch says your heart rate has dropped, t
 email you prepared** and can **act on your computer**, Windows or Linux, over SSH: wake it up, run
 a command of your own, destroy an encryption key, shred a folder and shut it down.
 
+So that the email does not fail when it matters, the app tells you on Home when no test has gone
+out yet with your sending account, or when the last email failed, and why. If Gmail, Yahoo or
+iCloud refuse the login, it walks you through creating the app password they need.
+
 Nothing is collected: the app only talks to the mail server and the computer you set up. See the
 [privacy policy](PRIVACY.md).
 
-In English, Spanish, Portuguese, French, German, Italian, Dutch, Polish, Russian, Ukrainian,
-Chinese, Japanese, Korean, Thai and Hindi.
+In English, Spanish, Catalan, Galician, Basque, Portuguese, French, German, Italian, Dutch,
+Polish, Russian, Ukrainian, Chinese, Japanese, Korean, Thai and Hindi.
 
 > **Beta.** The actions on the computer are destructive by design. Try the whole chain first with
 > a test folder and the **Fire now (test)** button, and only then point it at anything real.
@@ -26,6 +30,7 @@ Chinese, Japanese, Korean, Thai and Hindi.
 ## Install
 
 - **APK** from the [latest release](https://github.com/javimentallab/DeadManShot/releases/latest).
+- Huawei AppGallery and ONE store.
 - Google Play: on its way.
 
 Android 12 or later.
@@ -42,16 +47,25 @@ up to a month; when the pause ends, the countdown starts again from zero. **Fire
 exactly what a missed deadline does, after telling you who gets the email and what will run on
 the computer.
 
+Home also warns you about the email. **No test email yet** shows while the switch is on and no
+test has gone out with the current sending account (changing the server, the user or the
+password counts as a new account). **The last email did not go out** shows when the last test or
+alert failed, with the reason: wrong user or password, a server that cannot be found, or one that
+does not answer (some networks and countries block certain providers). Both have a *Send a test*
+button and a way to the Email tab, and they go away as soon as an email goes out.
+
 **Email** → recipients, subject, text and attachments, and the account it goes out from (your own,
 over SMTP, always with TLS and the certificate checked). *Fill with defaults* sets the server for
 Gmail, Yahoo, iCloud or Proton Mail. *Send a test to my own address* sends
-the same email to you with "[Test]" in the subject. The switch cannot be turned on until there is a
-recipient, a text and an account.
+the same email to you with "[Test]" in the subject, and the tab keeps showing how the last one
+went. The switch cannot be turned on until there is a recipient, a text and an account.
 
 What each provider asks for, which the tab also explains:
 
 - **Gmail, Yahoo, iCloud**: an *app password* (16 letters you create for this app), not your
-  usual password. The tab has a button to the page where it is created.
+  usual password. The tab has a button to the page where it is created, and if the test is
+  refused for the login, a three-step guide: turn on two-step verification, create the app
+  password and paste it.
 - **Proton Mail**: an *SMTP token*, which Proton only offers for addresses on your own domain with a
   paid plan (`smtp.protonmail.ch`, 587, STARTTLS).
 - **Outlook, Hotmail, Microsoft 365**: they no longer accept a password for sending, only a
@@ -131,4 +145,4 @@ See [CONTRIBUTING](CONTRIBUTING.md). To report a security problem privately, see
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE): any noncommercial use is allowed; commercial use needs the author's permission. Versions up to 0.9.3 were released under the MIT licence. Third-party licences are in [NOTICE](NOTICE).
+Source code available under the [PolyForm Noncommercial 1.0.0](LICENSE) licence: any noncommercial use is allowed; commercial use needs the author's permission. Versions up to 0.9.3 were released under the MIT licence. Third-party licences are in [NOTICE](NOTICE).

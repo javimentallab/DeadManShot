@@ -15,11 +15,16 @@ la aplicación **envía el correo que hayas preparado** y puede **actuar sobre t
 Windows o Linux, por SSH: encenderlo, ejecutar un comando tuyo, destruir una clave de cifrado,
 borrar una carpeta a fondo y apagarlo.
 
+Para que el correo no falle cuando importa, la aplicación avisa en Inicio cuando aún no ha salido
+ninguna prueba con tu cuenta de envío, o cuando el último correo no salió, y dice por qué. Si
+Gmail, Yahoo o iCloud rechazan el inicio de sesión, te guía para crear la contraseña de aplicación
+que piden.
+
 No recoge nada: la aplicación solo habla con el servidor de correo y el ordenador que configures.
 Consulta la [política de privacidad](PRIVACY.md).
 
-En inglés, español, portugués, francés, alemán, italiano, neerlandés, polaco, ruso, ucraniano,
-chino, japonés, coreano, tailandés e hindi.
+En castellano, inglés, catalán, gallego, euskera, portugués, francés, alemán, italiano,
+neerlandés, polaco, ruso, ucraniano, chino, japonés, coreano, tailandés e hindi.
 
 > **Beta.** Las acciones sobre el ordenador son destructivas a propósito. Prueba antes toda la
 > cadena con una carpeta de prueba y el botón **Disparar ahora (prueba)**, y solo después apúntala
@@ -28,6 +33,7 @@ chino, japonés, coreano, tailandés e hindi.
 ## Instalación
 
 - **APK** de la [última versión](https://github.com/javimentallab/DeadManShot/releases/latest).
+- Huawei AppGallery y ONE store.
 - Google Play: en camino.
 
 Android 12 o posterior.
@@ -44,16 +50,26 @@ tienes que confirmar (de 10 minutos a 3 días) y los recordatorios que quieras a
 atrás vuelve a empezar de cero. **Disparar ahora (prueba)** hace exactamente lo mismo que un plazo
 vencido, después de decirte a quién va el correo y qué se ejecutará en el ordenador.
 
+Inicio también avisa del correo. **Falta una prueba de correo** sale cuando el interruptor está
+encendido y aún no ha salido ninguna prueba con la cuenta de envío actual (cambiar el servidor, el
+usuario o la contraseña cuenta como cuenta nueva). **El último correo no salió** sale cuando falló
+la última prueba o el último aviso, con el motivo: usuario o contraseña incorrectos, un servidor
+que no se encuentra o que no responde (algunas redes y países bloquean ciertos proveedores). Los
+dos traen un botón *Enviar una prueba* y otro a la pestaña Correo, y desaparecen en cuanto un
+correo sale bien.
+
 **Correo** → destinatarios, asunto, texto y adjuntos, y la cuenta desde la que sale (la tuya, por
 SMTP, siempre con TLS y comprobando el certificado). *Rellenar por defecto* pone el servidor de
 Gmail, Yahoo, iCloud o Proton Mail. *Enviar una prueba a mi dirección* te
-manda el mismo correo con «[Prueba]» en el asunto. El interruptor no se puede encender hasta que
-haya un destinatario, un texto y una cuenta.
+manda el mismo correo con «[Prueba]» en el asunto, y la pestaña sigue mostrando cómo fue la
+última. El interruptor no se puede encender hasta que haya un destinatario, un texto y una cuenta.
 
 Lo que pide cada proveedor, que la pestaña también explica:
 
 - **Gmail, Yahoo, iCloud**: una *contraseña de aplicación* (16 letras que creas para esta
-  aplicación), no la de siempre. La pestaña tiene un botón a la página donde se crea.
+  aplicación), no la de siempre. La pestaña tiene un botón a la página donde se crea y, si la
+  prueba se rechaza por el inicio de sesión, una guía de tres pasos: activar la verificación en dos
+  pasos, crear la contraseña de aplicación y pegarla.
 - **Proton Mail**: un *token SMTP*, que Proton solo ofrece para direcciones con dominio propio en un
   plan de pago (`smtp.protonmail.ch`, 587, STARTTLS).
 - **Outlook, Hotmail, Microsoft 365**: ya no aceptan una contraseña para enviar, solo un inicio de
@@ -135,4 +151,4 @@ Consulta [CONTRIBUTING](CONTRIBUTING.md), en inglés. Para avisar en privado de 
 
 ## Licencia
 
-[PolyForm Noncommercial 1.0.0](LICENSE): se permite cualquier uso no comercial; el uso comercial necesita permiso del autor. Las versiones hasta la 0.9.3 se publicaron con licencia MIT. Las licencias de terceros están en [NOTICE](NOTICE).
+Código fuente disponible con licencia [PolyForm Noncommercial 1.0.0](LICENSE): se permite cualquier uso no comercial; el uso comercial necesita permiso del autor. Las versiones hasta la 0.9.3 se publicaron con licencia MIT. Las licencias de terceros están en [NOTICE](NOTICE).
