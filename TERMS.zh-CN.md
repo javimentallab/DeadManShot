@@ -1,12 +1,12 @@
-# 一般使用条款 — DeadManShot（在 Google Play 上分发的版本）
+# 一般使用条款 — DeadManShot（在 Google Play、Huawei AppGallery 和 ONE store 上分发的版本）
 
 *最后更新日期：2026年12月2日*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
-**1. 提供者身份。** DeadManShot 应用程序（以下简称“本应用”）由 Javier Comyn Pérez（地址：calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España，以下简称“提供者”）在 Google Play 上提供。有关本条款的任何通信均可通过 jotacomyn@gmail.com 或 https://github.com/javimentallab/DeadManShot/issues 向提供者发送。
+**1. 提供者身份。** DeadManShot 应用程序（以下简称“本应用”）由 Javier Comyn Pérez（地址：calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España，以下简称“提供者”）在 Google Play、Huawei AppGallery 和 ONE store（以下合称“应用商店”）上提供。有关本条款的任何通信均可通过 jotacomyn@gmail.com 或 https://github.com/javimentallab/DeadManShot/issues 向提供者发送。
 
-**2. 标的和许可。** 本条款规范通过 Google Play 分发的本应用的使用。购买本应用后，用户通过一次性付款获得在其设备上并按 Google Play 允许的条件使用本应用的许可。本应用的源代码根据 PolyForm Noncommercial 1.0.0 许可证单独分发。购买本应用不授予对其源代码的任何权利。本条款仅适用于在 Google Play 上分发的版本。
+**2. 标的和许可。** 本条款规范通过应用商店分发的本应用的使用。购买本应用后，用户通过一次性付款获得在其设备上并按用户购买本应用的应用商店允许的条件使用本应用的许可。本应用的源代码根据 PolyForm Noncommercial 1.0.0 许可证单独分发。购买本应用不授予对其源代码的任何权利。本条款仅适用于在应用商店上分发的版本。
 
 **3. 运行和技术限制。** 当用户未在所选截止时间之前确认时，或者在用户启用 *心率* 功能的情况下，当手表的测量值显示心率低于阈值或不再收到测量值时，本应用将发送电子邮件并执行用户配置的操作。其运行取决于提供者无法控制的因素，例如 Android 系统和设备的电池管理；网络连接；用户的邮件服务器；手表（必须与 Gadgetbridge 应用程序兼容并已与其配对）；以及对用户计算机的访问。因此，本应用可能延迟执行或不执行操作，也可能在用户不希望时执行操作，例如用户忘记确认时。本应用不得用作在紧急情况下求助的唯一手段。
 
@@ -18,7 +18,7 @@
 
 **7. 年龄。** 本应用仅供根据其本国法律已成年的人士使用。
 
-**8. 退款和消费者权利。** 购买和退款由 Google Play 根据其自身的政策处理。本条款的任何规定均不限制用户居住国法律赋予其作为消费者的权利，包括（如适用）数字内容的法定保证。
+**8. 退款和消费者权利。** 购买和退款由用户购买本应用的应用商店根据其自身的政策处理。本条款的任何规定均不限制用户居住国法律赋予其作为消费者的权利，包括（如适用）数字内容的法定保证。
 
 **9. 责任。** 在法律允许的范围内，提供者不对间接损害承担责任，不对因第3条所述原因导致本应用执行或未执行操作而产生的损害承担责任，不对用户配置的操作造成的数据丢失承担责任，也不对用户造成的损害承担责任。提供者根据西班牙现行法律，特别是西班牙《民法典》第1101条和第1902条的规定，承担损害赔偿责任。
 

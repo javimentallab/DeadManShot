@@ -6,7 +6,7 @@
 
 ## 1. Tratamenduaren arduraduna
 
-DeadManShot aplikazioa («Aplikazioa») Javier Comyn Pérezek («Hornitzailea») argitaratzen du Google Play plataforman, javimentallab garatzaile-izenarekin; haren helbidea honako hau da: calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España. Hornitzailea da 7. atalean aipatzen diren datu pertsonalen tratamenduaren arduraduna, eta Erabiltzailea Hornitzailearekin harremanetan jar daiteke jotacomyn@gmail.com helbidean.
+DeadManShot aplikazioa («Aplikazioa») Javier Comyn Pérezek («Hornitzailea») argitaratzen du Google Play, Huawei AppGallery eta ONE store plataformetan (batera, «Dendak»), javimentallab garatzaile-izenarekin; haren helbidea honako hau da: calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España. Hornitzailea da 7. atalean aipatzen diren datu pertsonalen tratamenduaren arduraduna, eta Erabiltzailea Hornitzailearekin harremanetan jar daiteke jotacomyn@gmail.com helbidean.
 
 ## 2. Aplikazioan ez da datu pertsonalik tratatzen
 
@@ -31,11 +31,11 @@ Aplikazioak gailuaren biltegiratze pribatuan gordetzen ditu: epearen ezarpenak; 
 
 ## 6. Baimenak
 
-Aplikazioak jakinarazpenetarako baimena eskatzen dio Erabiltzaileari, Android 13tik aurrera, gogorarazpenetarako, alarmetarako eta emaitzetarako, eta alarma zehatzetarako baimena («Alarmak eta gogorarazpenak»), epea bere orduan bete dadin. Aplikazioak erabiltzen dituen gainerako baimenak instalatzean ematen dira, eta Google Play plataformako haren fitxan ageri dira.
+Aplikazioak jakinarazpenetarako baimena eskatzen dio Erabiltzaileari, Android 13tik aurrera, gogorarazpenetarako, alarmetarako eta emaitzetarako, eta alarma zehatzetarako baimena («Alarmak eta gogorarazpenak»), epea bere orduan bete dadin. Aplikazioak erabiltzen dituen gainerako baimenak instalatzean ematen dira, eta Denda bakoitzeko haren fitxan ageri dira.
 
 ## 7. Erosketa-datuak
 
-Aplikazioa Google Play bidez erosten da, eta hark kudeatzen du ordainketa, bere baldintzen eta pribatutasun-politikaren arabera. Hornitzaileak ez ditu jasotzen Erabiltzailearen ordainketa-datuak. Eskaera bakoitzerako, Googlek datu mugatuak ematen dizkio Hornitzaileari, hala nola eskaera-zenbakia, data, zenbatekoa eta eroslearen herrialdea.
+Aplikazioa Dendetako baten bidez erosten da, eta hark kudeatzen du ordainketa, bere baldintzen eta pribatutasun-politikaren arabera. Hornitzaileak ez ditu jasotzen Erabiltzailearen ordainketa-datuak. Eskaera bakoitzerako, dagokion Dendak datu mugatuak ematen dizkio Hornitzaileari, hala nola eskaera-zenbakia, data, zenbatekoa eta eroslearen herrialdea.
 
 Europako Parlamentuaren eta Kontseiluaren 2016ko apirilaren 27ko 2016/679 (EB) Erregelamenduaren (Datuak Babesteko Erregelamendu Orokorra) 13. artikuluak eskatzen duenez, honako informazio hau ematen da:
 

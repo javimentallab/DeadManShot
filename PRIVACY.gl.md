@@ -6,7 +6,7 @@
 
 ## 1. Responsable do tratamento
 
-A aplicación DeadManShot (a «Aplicación») é publicada en Google Play por Javier Comyn Pérez, con domicilio en calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (o «Prestador»), baixo o nome de desenvolvedor javimentallab. O Prestador é o responsable do tratamento dos datos persoais a que se refire o apartado 7, e o Usuario pode contactar co Prestador no enderezo jotacomyn@gmail.com.
+A aplicación DeadManShot (a «Aplicación») é publicada en Google Play, Huawei AppGallery e ONE store (conxuntamente, as «Tendas») por Javier Comyn Pérez, con domicilio en calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (o «Prestador»), baixo o nome de desenvolvedor javimentallab. O Prestador é o responsable do tratamento dos datos persoais a que se refire o apartado 7, e o Usuario pode contactar co Prestador no enderezo jotacomyn@gmail.com.
 
 ## 2. Ausencia de tratamento de datos persoais na Aplicación
 
@@ -31,11 +31,11 @@ A Aplicación almacena no almacenamento privado do dispositivo: os axustes do pr
 
 ## 6. Permisos
 
-A Aplicación solicita ao Usuario o permiso de notificacións, a partir de Android 13, para os recordatorios, as alarmas e os resultados, e o de alarmas exactas («Alarmas e recordatorios»), para que o prazo se cumpra á súa hora. Os demais permisos que utiliza a Aplicación concédense ao instalala e figuran na súa ficha de Google Play.
+A Aplicación solicita ao Usuario o permiso de notificacións, a partir de Android 13, para os recordatorios, as alarmas e os resultados, e o de alarmas exactas («Alarmas e recordatorios»), para que o prazo se cumpra á súa hora. Os demais permisos que utiliza a Aplicación concédense ao instalala e figuran na súa ficha de cada unha das Tendas.
 
 ## 7. Datos de compra
 
-A Aplicación adquírese a través de Google Play, que xestiona o pagamento conforme ás súas propias condicións e á súa política de privacidade. O Prestador non recibe os datos de pagamento do Usuario. Por cada pedido, Google facilita ao Prestador datos limitados, como o número de pedido, a data, o importe e o país do comprador.
+A Aplicación adquírese a través dunha das Tendas, que xestiona o pagamento conforme ás súas propias condicións e á súa política de privacidade. O Prestador non recibe os datos de pagamento do Usuario. Por cada pedido, a Tenda correspondente facilita ao Prestador datos limitados, como o número de pedido, a data, o importe e o país do comprador.
 
 Conforme ao exixido polo artigo 13 do Regulamento (UE) 2016/679 do Parlamento Europeo e do Consello, do 27 de abril de 2016 (Regulamento xeral de protección de datos), facilítase a seguinte información:
 

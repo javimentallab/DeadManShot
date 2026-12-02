@@ -6,7 +6,7 @@
 
 ## 1. Administrator danych
 
-Wydawcą aplikacji DeadManShot („Aplikacja”) w Google Play jest Javier Comyn Pérez, adres: calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España („Dostawca”), działający pod nazwą dewelopera javimentallab. Dostawca jest administratorem danych osobowych, o których mowa w punkcie 7, a Użytkownik może skontaktować się z Dostawcą pod adresem jotacomyn@gmail.com.
+Wydawcą aplikacji DeadManShot („Aplikacja”) w Google Play, Huawei AppGallery i ONE store (łącznie „Sklepy”) jest Javier Comyn Pérez, adres: calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España („Dostawca”), działający pod nazwą dewelopera javimentallab. Dostawca jest administratorem danych osobowych, o których mowa w punkcie 7, a Użytkownik może skontaktować się z Dostawcą pod adresem jotacomyn@gmail.com.
 
 ## 2. Brak przetwarzania danych osobowych w Aplikacji
 
@@ -31,11 +31,11 @@ Aplikacja przechowuje w prywatnej pamięci urządzenia: ustawienia terminu; wiad
 
 ## 6. Uprawnienia
 
-Aplikacja prosi Użytkownika o uprawnienie do powiadomień, począwszy od systemu Android 13, na potrzeby przypomnień, alarmów i wyników, oraz o uprawnienie do dokładnych alarmów („Alarmy i przypomnienia”), aby termin był dotrzymany punktualnie. Pozostałe uprawnienia używane przez Aplikację są przyznawane podczas jej instalacji i wymienione na jej stronie w Google Play.
+Aplikacja prosi Użytkownika o uprawnienie do powiadomień, począwszy od systemu Android 13, na potrzeby przypomnień, alarmów i wyników, oraz o uprawnienie do dokładnych alarmów („Alarmy i przypomnienia”), aby termin był dotrzymany punktualnie. Pozostałe uprawnienia używane przez Aplikację są przyznawane podczas jej instalacji i wymienione na jej stronie w każdym ze Sklepów.
 
 ## 7. Dane dotyczące zakupu
 
-Aplikację nabywa się za pośrednictwem serwisu Google Play, który obsługuje płatność na podstawie własnych warunków i własnej polityki prywatności. Dostawca nie otrzymuje danych płatniczych Użytkownika. W odniesieniu do każdego zamówienia Google przekazuje Dostawcy ograniczony zakres danych, takich jak numer zamówienia, data, kwota i kraj nabywcy.
+Aplikację nabywa się za pośrednictwem jednego ze Sklepów, który obsługuje płatność na podstawie własnych warunków i własnej polityki prywatności. Dostawca nie otrzymuje danych płatniczych Użytkownika. W odniesieniu do każdego zamówienia właściwy Sklep przekazuje Dostawcy ograniczony zakres danych, takich jak numer zamówienia, data, kwota i kraj nabywcy.
 
 Zgodnie z art. 13 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (ogólne rozporządzenie o ochronie danych) podaje się następujące informacje:
 

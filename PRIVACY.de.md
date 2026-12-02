@@ -6,7 +6,7 @@
 
 ## 1. Verantwortlicher
 
-Die Anwendung DeadManShot (die „App“) wird auf Google Play von Javier Comyn Pérez, mit Anschrift calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (der „Anbieter“), unter dem Entwicklernamen javimentallab veröffentlicht. Der Anbieter ist der Verantwortliche für die in Abschnitt 7 genannten personenbezogenen Daten, und der Nutzer kann den Anbieter unter jotacomyn@gmail.com kontaktieren.
+Die Anwendung DeadManShot (die „App“) wird auf Google Play, Huawei AppGallery und ONE store (zusammen die „Stores“) von Javier Comyn Pérez, mit Anschrift calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (der „Anbieter“), unter dem Entwicklernamen javimentallab veröffentlicht. Der Anbieter ist der Verantwortliche für die in Abschnitt 7 genannten personenbezogenen Daten, und der Nutzer kann den Anbieter unter jotacomyn@gmail.com kontaktieren.
 
 ## 2. Keine Verarbeitung personenbezogener Daten in der App
 
@@ -31,11 +31,11 @@ Die App speichert im privaten Speicher des Geräts: die Einstellungen zur Frist;
 
 ## 6. Berechtigungen
 
-Die App fordert vom Nutzer ab Android 13 die Berechtigung für Benachrichtigungen für die Erinnerungen, die Alarme und die Ergebnisse an sowie die Berechtigung für genaue Alarme („Wecker und Erinnerungen“), damit die Frist pünktlich eingehalten wird. Die übrigen von der App verwendeten Berechtigungen werden bei der Installation erteilt und sind auf ihrer Seite bei Google Play aufgeführt.
+Die App fordert vom Nutzer ab Android 13 die Berechtigung für Benachrichtigungen für die Erinnerungen, die Alarme und die Ergebnisse an sowie die Berechtigung für genaue Alarme („Wecker und Erinnerungen“), damit die Frist pünktlich eingehalten wird. Die übrigen von der App verwendeten Berechtigungen werden bei der Installation erteilt und sind auf ihrer Seite in jedem der Stores aufgeführt.
 
 ## 7. Kaufdaten
 
-Die App wird über Google Play erworben, das die Zahlung nach seinen eigenen Bedingungen und seiner eigenen Datenschutzerklärung abwickelt. Der Anbieter erhält die Zahlungsdaten des Nutzers nicht. Zu jeder Bestellung stellt Google dem Anbieter begrenzte Daten zur Verfügung, etwa die Bestellnummer, das Datum, den Betrag und das Land des Käufers.
+Die App wird über einen der Stores erworben, der die Zahlung nach seinen eigenen Bedingungen und seiner eigenen Datenschutzerklärung abwickelt. Der Anbieter erhält die Zahlungsdaten des Nutzers nicht. Zu jeder Bestellung stellt der jeweilige Store dem Anbieter begrenzte Daten zur Verfügung, etwa die Bestellnummer, das Datum, den Betrag und das Land des Käufers.
 
 Gemäß Artikel 13 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 (Datenschutz-Grundverordnung) werden folgende Informationen bereitgestellt:
 

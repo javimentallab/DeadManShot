@@ -6,7 +6,7 @@
 
 ## 1. Responsable del tractament
 
-L'aplicació DeadManShot (l'«Aplicació») és publicada a Google Play per Javier Comyn Pérez, amb domicili a calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (el «Prestador»), sota el nom de desenvolupador javimentallab. El Prestador és el responsable del tractament de les dades personals a què es refereix l'apartat 7, i l'Usuari pot contactar amb el Prestador a l'adreça jotacomyn@gmail.com.
+L'aplicació DeadManShot (l'«Aplicació») és publicada a Google Play, Huawei AppGallery i ONE store (conjuntament, les «Botigues») per Javier Comyn Pérez, amb domicili a calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (el «Prestador»), sota el nom de desenvolupador javimentallab. El Prestador és el responsable del tractament de les dades personals a què es refereix l'apartat 7, i l'Usuari pot contactar amb el Prestador a l'adreça jotacomyn@gmail.com.
 
 ## 2. Absència de tractament de dades personals a l'Aplicació
 
@@ -31,11 +31,11 @@ L'Aplicació emmagatzema a l'emmagatzematge privat del dispositiu: la configurac
 
 ## 6. Permisos
 
-L'Aplicació sol·licita a l'Usuari el permís de notificacions, a partir d'Android 13, per als recordatoris, les alarmes i els resultats, i el d'alarmes exactes («Alarmes i recordatoris»), perquè el termini es compleixi a l'hora. Els altres permisos que utilitza l'Aplicació es concedeixen en instal·lar-la i figuren a la seva fitxa de Google Play.
+L'Aplicació sol·licita a l'Usuari el permís de notificacions, a partir d'Android 13, per als recordatoris, les alarmes i els resultats, i el d'alarmes exactes («Alarmes i recordatoris»), perquè el termini es compleixi a l'hora. Els altres permisos que utilitza l'Aplicació es concedeixen en instal·lar-la i figuren a la seva fitxa de cadascuna de les Botigues.
 
 ## 7. Dades de compra
 
-L'Aplicació s'adquireix a través de Google Play, que gestiona el pagament d'acord amb les seves pròpies condicions i la seva política de privadesa. El Prestador no rep les dades de pagament de l'Usuari. Per a cada comanda, Google facilita al Prestador dades limitades, com ara el número de comanda, la data, l'import i el país del comprador.
+L'Aplicació s'adquireix a través d'una de les Botigues, que gestiona el pagament d'acord amb les seves pròpies condicions i la seva política de privadesa. El Prestador no rep les dades de pagament de l'Usuari. Per a cada comanda, la Botiga corresponent facilita al Prestador dades limitades, com ara el número de comanda, la data, l'import i el país del comprador.
 
 D'acord amb el que exigeix l'article 13 del Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d'abril de 2016 (Reglament general de protecció de dades), es facilita la informació següent:
 

@@ -1,12 +1,12 @@
-# Condiciones generales de uso — DeadManShot (versión distribuida en Google Play)
+# Condiciones generales de uso — DeadManShot (versión distribuida en Google Play, Huawei AppGallery y ONE store)
 
 *Última actualización: 2 de diciembre de 2026*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
-**1. Identificación del Titular.** La aplicación DeadManShot (en adelante, «la Aplicación») se ofrece en Google Play por Javier Comyn Pérez, con domicilio en calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (en adelante, «el Titular»). Cualquier comunicación relativa a estas condiciones podrá dirigirse al Titular en jotacomyn@gmail.com o a través de https://github.com/javimentallab/DeadManShot/issues.
+**1. Identificación del Titular.** La aplicación DeadManShot (en adelante, «la Aplicación») se ofrece en Google Play, Huawei AppGallery y ONE store (en adelante, conjuntamente, «las Tiendas») por Javier Comyn Pérez, con domicilio en calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (en adelante, «el Titular»). Cualquier comunicación relativa a estas condiciones podrá dirigirse al Titular en jotacomyn@gmail.com o a través de https://github.com/javimentallab/DeadManShot/issues.
 
-**2. Objeto y licencia.** Las presentes condiciones regulan el uso de la Aplicación distribuida a través de Google Play. Su adquisición otorga al Usuario una licencia de uso, mediante pago único, en sus dispositivos y en los términos que permita Google Play. El código fuente de la Aplicación se distribuye por separado bajo licencia PolyForm Noncommercial 1.0.0. La adquisición de la Aplicación no otorga derechos sobre su código fuente. Estas condiciones se aplican únicamente a la versión distribuida en Google Play.
+**2. Objeto y licencia.** Las presentes condiciones regulan el uso de la Aplicación distribuida a través de las Tiendas. Su adquisición otorga al Usuario una licencia de uso, mediante pago único, en sus dispositivos y en los términos que permita la Tienda en que la haya adquirido. El código fuente de la Aplicación se distribuye por separado bajo licencia PolyForm Noncommercial 1.0.0. La adquisición de la Aplicación no otorga derechos sobre su código fuente. Estas condiciones se aplican únicamente a la versión distribuida en las Tiendas.
 
 **3. Funcionamiento y limitaciones técnicas.** La Aplicación envía el correo y ejecuta las acciones que el Usuario haya configurado cuando este no confirma dentro del plazo elegido o, si activa la función *Pulso*, cuando las mediciones del reloj indican un pulso inferior al umbral o dejan de recibirse. Su funcionamiento depende de factores ajenos al Titular, como el sistema Android y la gestión de la batería del dispositivo; la conexión a la red; el servidor de correo del Usuario; el reloj, que debe ser compatible con la aplicación Gadgetbridge y estar vinculado a ella; y el acceso al ordenador del Usuario. Por ello, la Aplicación puede actuar con retraso o no actuar, y también actuar cuando el Usuario no lo desee, por ejemplo, si olvida confirmar. La Aplicación no debe utilizarse como único medio para pedir ayuda en una emergencia.
 
@@ -18,7 +18,7 @@
 
 **7. Edad.** La Aplicación está destinada exclusivamente a personas mayores de edad conforme a la legislación de su país.
 
-**8. Reembolsos y derechos del consumidor.** Las compras y los reembolsos se gestionan por Google Play conforme a sus propias políticas. Nada de lo dispuesto en estas condiciones limita los derechos que la legislación del país de residencia del Usuario le reconoce como consumidor, incluida, cuando proceda, la garantía legal de los contenidos digitales.
+**8. Reembolsos y derechos del consumidor.** Las compras y los reembolsos se gestionan por la Tienda en que el Usuario haya adquirido la Aplicación, conforme a sus propias políticas. Nada de lo dispuesto en estas condiciones limita los derechos que la legislación del país de residencia del Usuario le reconoce como consumidor, incluida, cuando proceda, la garantía legal de los contenidos digitales.
 
 **9. Responsabilidad.** En la medida permitida por la ley, el Titular no responde de los daños indirectos, ni de los derivados de que la Aplicación actúe o deje de actuar por las causas indicadas en la cláusula 3, ni de la pérdida de datos causada por las acciones que configure el Usuario, ni de los perjuicios que cause. El Titular responde de los daños y perjuicios conforme a la legislación vigente en España, en particular los artículos 1101 y 1902 del Código Civil.
 

@@ -1,12 +1,12 @@
-# Ogólne warunki korzystania — DeadManShot (wersja rozpowszechniana w Google Play)
+# Ogólne warunki korzystania — DeadManShot (wersja rozpowszechniana w Google Play, Huawei AppGallery i ONE store)
 
 *Ostatnia aktualizacja: 2 grudnia 2026 r.*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
-**1. Identyfikacja Dostawcy.** Aplikację DeadManShot („Aplikacja”) oferuje w Google Play Javier Comyn Pérez, adres: calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España („Dostawca”). Wszelką korespondencję dotyczącą niniejszych warunków można kierować do Dostawcy pod adresem jotacomyn@gmail.com lub za pośrednictwem strony https://github.com/javimentallab/DeadManShot/issues.
+**1. Identyfikacja Dostawcy.** Aplikację DeadManShot („Aplikacja”) oferuje w Google Play, Huawei AppGallery i ONE store (łącznie „Sklepy”) Javier Comyn Pérez, adres: calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España („Dostawca”). Wszelką korespondencję dotyczącą niniejszych warunków można kierować do Dostawcy pod adresem jotacomyn@gmail.com lub za pośrednictwem strony https://github.com/javimentallab/DeadManShot/issues.
 
-**2. Przedmiot i licencja.** Niniejsze warunki regulują korzystanie z Aplikacji rozpowszechnianej za pośrednictwem Google Play. Jej nabycie przyznaje Użytkownikowi licencję na korzystanie z niej, za jednorazową opłatą, na jego urządzeniach i w zakresie dozwolonym przez Google Play. Kod źródłowy Aplikacji jest rozpowszechniany oddzielnie na licencji PolyForm Noncommercial 1.0.0. Nabycie Aplikacji nie przyznaje żadnych praw do jej kodu źródłowego. Niniejsze warunki mają zastosowanie wyłącznie do wersji rozpowszechnianej w Google Play.
+**2. Przedmiot i licencja.** Niniejsze warunki regulują korzystanie z Aplikacji rozpowszechnianej za pośrednictwem Sklepów. Jej nabycie przyznaje Użytkownikowi licencję na korzystanie z niej, za jednorazową opłatą, na jego urządzeniach i w zakresie dozwolonym przez Sklep, w którym ją nabył. Kod źródłowy Aplikacji jest rozpowszechniany oddzielnie na licencji PolyForm Noncommercial 1.0.0. Nabycie Aplikacji nie przyznaje żadnych praw do jej kodu źródłowego. Niniejsze warunki mają zastosowanie wyłącznie do wersji rozpowszechnianej w Sklepach.
 
 **3. Działanie i ograniczenia techniczne.** Aplikacja wysyła wiadomość e-mail i wykonuje działania skonfigurowane przez Użytkownika, gdy nie dokona on potwierdzenia w wybranym terminie lub, jeżeli włączy funkcję *Tętno*, gdy pomiary z zegarka wskazują tętno poniżej progu lub przestają napływać. Jej działanie zależy od czynników niezależnych od Dostawcy, takich jak system Android i zarządzanie baterią urządzenia; połączenie z siecią; serwer poczty Użytkownika; zegarek, który musi być zgodny z aplikacją Gadgetbridge i z nią sparowany; oraz dostęp do komputera Użytkownika. W związku z tym Aplikacja może zadziałać z opóźnieniem lub nie zadziałać, a także zadziałać wtedy, gdy Użytkownik sobie tego nie życzy, na przykład jeżeli zapomni dokonać potwierdzenia. Aplikacja nie może być używana jako jedyny sposób wezwania pomocy w sytuacji awaryjnej.
 
@@ -18,7 +18,7 @@
 
 **7. Wiek.** Aplikacja jest przeznaczona wyłącznie dla osób pełnoletnich zgodnie z prawem ich kraju.
 
-**8. Zwroty i prawa konsumenta.** Zakupy i zwroty są obsługiwane przez Google Play na podstawie własnych zasad tego serwisu. Żadne z postanowień niniejszych warunków nie ogranicza praw przyznanych Użytkownikowi jako konsumentowi przez prawo kraju jego zamieszkania, w tym, w stosownych przypadkach, ustawowej gwarancji na treści cyfrowe.
+**8. Zwroty i prawa konsumenta.** Zakupy i zwroty są obsługiwane przez Sklep, w którym Użytkownik nabył Aplikację, na podstawie własnych zasad tego Sklepu. Żadne z postanowień niniejszych warunków nie ogranicza praw przyznanych Użytkownikowi jako konsumentowi przez prawo kraju jego zamieszkania, w tym, w stosownych przypadkach, ustawowej gwarancji na treści cyfrowe.
 
 **9. Odpowiedzialność.** W zakresie dozwolonym przez prawo Dostawca nie ponosi odpowiedzialności za szkody pośrednie ani za szkody wynikające z tego, że Aplikacja zadziała lub nie zadziała z przyczyn wskazanych w klauzuli 3, ani za utratę danych spowodowaną działaniami skonfigurowanymi przez Użytkownika, ani za szkody przez niego wyrządzone. Dostawca ponosi odpowiedzialność za szkody zgodnie z prawem obowiązującym w Hiszpanii, w szczególności z art. 1101 i 1902 hiszpańskiego kodeksu cywilnego.
 

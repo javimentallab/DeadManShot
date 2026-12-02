@@ -1,12 +1,12 @@
-# 일반 이용약관 — DeadManShot (Google Play 배포 버전)
+# 일반 이용약관 — DeadManShot (Google Play, Huawei AppGallery 및 ONE store 배포 버전)
 
 *최종 업데이트: 2026년 12월 2일*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
-**1. 제공자 식별 정보.** DeadManShot 애플리케이션(이하 “본 앱”)은 calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España에 주소를 둔 Javier Comyn Pérez(이하 “제공자”)가 Google Play에서 제공합니다. 본 약관에 관한 모든 연락은 jotacomyn@gmail.com 또는 https://github.com/javimentallab/DeadManShot/issues 를 통해 제공자에게 할 수 있습니다.
+**1. 제공자 식별 정보.** DeadManShot 애플리케이션(이하 “본 앱”)은 calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España에 주소를 둔 Javier Comyn Pérez(이하 “제공자”)가 Google Play, Huawei AppGallery 및 ONE store(이하 통칭하여 “스토어”)에서 제공합니다. 본 약관에 관한 모든 연락은 jotacomyn@gmail.com 또는 https://github.com/javimentallab/DeadManShot/issues 를 통해 제공자에게 할 수 있습니다.
 
-**2. 목적 및 라이선스.** 본 약관은 Google Play를 통해 배포되는 본 앱의 이용을 규율합니다. 본 앱을 구입하면 이용자에게는 일회성 결제를 통해, 이용자의 기기에서 Google Play가 허용하는 조건에 따라 이용할 수 있는 라이선스가 부여됩니다. 본 앱의 소스 코드는 PolyForm Noncommercial 1.0.0 라이선스에 따라 별도로 배포됩니다. 본 앱을 구입하더라도 그 소스 코드에 대한 권리는 부여되지 않습니다. 본 약관은 Google Play에서 배포되는 버전에만 적용됩니다.
+**2. 목적 및 라이선스.** 본 약관은 스토어를 통해 배포되는 본 앱의 이용을 규율합니다. 본 앱을 구입하면 이용자에게는 일회성 결제를 통해, 이용자의 기기에서 이용자가 본 앱을 구입한 스토어가 허용하는 조건에 따라 이용할 수 있는 라이선스가 부여됩니다. 본 앱의 소스 코드는 PolyForm Noncommercial 1.0.0 라이선스에 따라 별도로 배포됩니다. 본 앱을 구입하더라도 그 소스 코드에 대한 권리는 부여되지 않습니다. 본 약관은 스토어에서 배포되는 버전에만 적용됩니다.
 
 **3. 작동 및 기술적 제한.** 본 앱은 이용자가 선택한 기한 내에 확인하지 않는 경우, 또는 이용자가 *심박* 기능을 활성화한 때에는 시계의 측정값이 기준값보다 낮은 심박수를 나타내거나 측정값이 더 이상 수신되지 않는 경우, 이메일을 보내고 이용자가 설정한 작업을 실행합니다. 본 앱의 작동은 Android 시스템과 기기의 배터리 관리, 네트워크 연결, 이용자의 메일 서버, Gadgetbridge 애플리케이션과 호환되고 이에 페어링되어 있어야 하는 시계, 이용자의 컴퓨터에 대한 접근 등 제공자의 통제 밖에 있는 요인에 좌우됩니다. 따라서 본 앱은 지연되어 작동하거나 작동하지 않을 수 있으며, 예를 들어 이용자가 확인을 잊은 경우와 같이 이용자가 원하지 않을 때 작동할 수도 있습니다. 본 앱을 긴급 상황에서 도움을 요청하는 유일한 수단으로 사용해서는 안 됩니다.
 
@@ -18,7 +18,7 @@
 
 **7. 연령.** 본 앱은 각자의 국가 법령에 따른 성년자만을 대상으로 합니다.
 
-**8. 환불 및 소비자의 권리.** 구매 및 환불은 Google Play가 자체 정책에 따라 처리합니다. 본 약관의 어떠한 규정도 이용자의 거주 국가의 법령이 소비자인 이용자에게 인정하는 권리(해당하는 경우 디지털 콘텐츠에 대한 법정 보증을 포함합니다)를 제한하지 않습니다.
+**8. 환불 및 소비자의 권리.** 구매 및 환불은 이용자가 본 앱을 구입한 스토어가 자체 정책에 따라 처리합니다. 본 약관의 어떠한 규정도 이용자의 거주 국가의 법령이 소비자인 이용자에게 인정하는 권리(해당하는 경우 디지털 콘텐츠에 대한 법정 보증을 포함합니다)를 제한하지 않습니다.
 
 **9. 책임.** 법률이 허용하는 범위에서, 제공자는 간접 손해, 제3조에 기재된 사유로 본 앱이 작동하거나 작동하지 않음으로써 발생하는 손해, 이용자가 설정한 작업으로 인한 데이터 손실, 또는 이용자가 야기하는 손해에 대하여 책임을 지지 않습니다. 제공자는 스페인의 현행 법령, 특히 스페인 민법 제1101조 및 제1902조에 따라 손해배상 책임을 부담합니다.
 

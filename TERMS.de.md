@@ -1,12 +1,12 @@
-# Allgemeine Nutzungsbedingungen — DeadManShot (über Google Play vertriebene Version)
+# Allgemeine Nutzungsbedingungen — DeadManShot (über Google Play, Huawei AppGallery und ONE store vertriebene Version)
 
 *Letzte Aktualisierung: 2. Dezember 2026*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
-**1. Identität des Anbieters.** Die Anwendung DeadManShot (die „App“) wird auf Google Play von Javier Comyn Pérez, mit Anschrift calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (der „Anbieter“), angeboten. Jede Mitteilung im Zusammenhang mit diesen Bedingungen kann unter jotacomyn@gmail.com oder über https://github.com/javimentallab/DeadManShot/issues an den Anbieter gerichtet werden.
+**1. Identität des Anbieters.** Die Anwendung DeadManShot (die „App“) wird auf Google Play, Huawei AppGallery und ONE store (zusammen die „Stores“) von Javier Comyn Pérez, mit Anschrift calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (der „Anbieter“), angeboten. Jede Mitteilung im Zusammenhang mit diesen Bedingungen kann unter jotacomyn@gmail.com oder über https://github.com/javimentallab/DeadManShot/issues an den Anbieter gerichtet werden.
 
-**2. Gegenstand und Lizenz.** Diese Bedingungen regeln die Nutzung der über Google Play vertriebenen App. Ihr Erwerb räumt dem Nutzer gegen einmalige Zahlung eine Lizenz zur Nutzung auf seinen Geräten in dem von Google Play gestatteten Umfang ein. Der Quellcode der App wird gesondert unter der Lizenz PolyForm Noncommercial 1.0.0 vertrieben. Der Erwerb der App gewährt keine Rechte an ihrem Quellcode. Diese Bedingungen gelten ausschließlich für die über Google Play vertriebene Version.
+**2. Gegenstand und Lizenz.** Diese Bedingungen regeln die Nutzung der über die Stores vertriebenen App. Ihr Erwerb räumt dem Nutzer gegen einmalige Zahlung eine Lizenz zur Nutzung auf seinen Geräten in dem Umfang ein, den der Store, in dem er sie erworben hat, gestattet. Der Quellcode der App wird gesondert unter der Lizenz PolyForm Noncommercial 1.0.0 vertrieben. Der Erwerb der App gewährt keine Rechte an ihrem Quellcode. Diese Bedingungen gelten ausschließlich für die über die Stores vertriebene Version.
 
 **3. Funktionsweise und technische Einschränkungen.** Die App sendet die E-Mail und führt die vom Nutzer eingerichteten Aktionen aus, wenn dieser nicht innerhalb der gewählten Frist bestätigt oder, falls er die Funktion *Puls* aktiviert, wenn die Messungen der Uhr einen Puls unterhalb des Schwellenwerts anzeigen oder nicht mehr empfangen werden. Ihre Funktionsweise hängt von Faktoren ab, die außerhalb des Einflussbereichs des Anbieters liegen, wie dem Android-System und der Akkuverwaltung des Geräts; der Netzwerkverbindung; dem Mailserver des Nutzers; der Uhr, die mit der Anwendung Gadgetbridge kompatibel und mit ihr gekoppelt sein muss; und dem Zugriff auf den Computer des Nutzers. Daher kann die App verzögert oder gar nicht tätig werden und auch dann tätig werden, wenn der Nutzer dies nicht wünscht, beispielsweise wenn er die Bestätigung vergisst. Die App darf nicht als einziges Mittel verwendet werden, um in einem Notfall Hilfe zu rufen.
 
@@ -18,7 +18,7 @@
 
 **7. Alter.** Die App ist ausschließlich für Personen bestimmt, die nach dem Recht ihres Landes volljährig sind.
 
-**8. Erstattungen und Verbraucherrechte.** Käufe und Erstattungen werden von Google Play nach seinen eigenen Richtlinien abgewickelt. Keine Bestimmung dieser Bedingungen schränkt die Rechte ein, die dem Nutzer als Verbraucher nach dem Recht seines Wohnsitzlandes zustehen, einschließlich gegebenenfalls der gesetzlichen Gewährleistung für digitale Inhalte.
+**8. Erstattungen und Verbraucherrechte.** Käufe und Erstattungen werden von dem Store, in dem der Nutzer die App erworben hat, nach seinen eigenen Richtlinien abgewickelt. Keine Bestimmung dieser Bedingungen schränkt die Rechte ein, die dem Nutzer als Verbraucher nach dem Recht seines Wohnsitzlandes zustehen, einschließlich gegebenenfalls der gesetzlichen Gewährleistung für digitale Inhalte.
 
 **9. Haftung.** Soweit gesetzlich zulässig, haftet der Anbieter weder für mittelbare Schäden noch für Schäden, die daraus entstehen, dass die App aus den in Ziffer 3 genannten Gründen tätig wird oder nicht tätig wird, noch für Datenverluste, die durch die vom Nutzer eingerichteten Aktionen verursacht werden, noch für Schäden, die der Nutzer verursacht. Der Anbieter haftet für Schäden nach den in Spanien geltenden Rechtsvorschriften, insbesondere den Artikeln 1101 und 1902 des spanischen Zivilgesetzbuchs.
 

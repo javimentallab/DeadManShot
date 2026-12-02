@@ -1,12 +1,12 @@
-# Termos gerais de utilização — DeadManShot (versão distribuída no Google Play)
+# Termos gerais de utilização — DeadManShot (versão distribuída no Google Play, na Huawei AppGallery e na ONE store)
 
 *Última atualização: 2 de dezembro de 2026*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
-**1. Identificação do Fornecedor.** A aplicação DeadManShot (a «Aplicação») é disponibilizada no Google Play por Javier Comyn Pérez, com domicílio em calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (o «Fornecedor»). Qualquer comunicação relativa aos presentes termos pode ser dirigida ao Fornecedor através de jotacomyn@gmail.com ou de https://github.com/javimentallab/DeadManShot/issues.
+**1. Identificação do Fornecedor.** A aplicação DeadManShot (a «Aplicação») é disponibilizada no Google Play, na Huawei AppGallery e na ONE store (conjuntamente, as «Lojas») por Javier Comyn Pérez, com domicílio em calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (o «Fornecedor»). Qualquer comunicação relativa aos presentes termos pode ser dirigida ao Fornecedor através de jotacomyn@gmail.com ou de https://github.com/javimentallab/DeadManShot/issues.
 
-**2. Objeto e licença.** Os presentes termos regulam a utilização da Aplicação distribuída através do Google Play. A sua aquisição confere ao Utilizador uma licença de utilização, mediante pagamento único, nos seus dispositivos e nos termos que o Google Play permita. O código-fonte da Aplicação é distribuído separadamente ao abrigo da licença PolyForm Noncommercial 1.0.0. A aquisição da Aplicação não confere direitos sobre o seu código-fonte. Os presentes termos aplicam-se apenas à versão distribuída no Google Play.
+**2. Objeto e licença.** Os presentes termos regulam a utilização da Aplicação distribuída através das Lojas. A sua aquisição confere ao Utilizador uma licença de utilização, mediante pagamento único, nos seus dispositivos e nos termos permitidos pela Loja em que a tenha adquirido. O código-fonte da Aplicação é distribuído separadamente ao abrigo da licença PolyForm Noncommercial 1.0.0. A aquisição da Aplicação não confere direitos sobre o seu código-fonte. Os presentes termos aplicam-se apenas à versão distribuída nas Lojas.
 
 **3. Funcionamento e limitações técnicas.** A Aplicação envia a mensagem de correio eletrónico e executa as ações configuradas pelo Utilizador quando este não confirma dentro do prazo escolhido ou, se ativar a função *Pulso*, quando as medições do relógio indicam um pulso inferior ao limite ou deixam de ser recebidas. O seu funcionamento depende de fatores alheios ao Fornecedor, como o sistema Android e a gestão da bateria do dispositivo; a ligação à rede; o servidor de correio do Utilizador; o relógio, que deve ser compatível com a aplicação Gadgetbridge e estar associado a ela; e o acesso ao computador do Utilizador. Por esse motivo, a Aplicação pode atuar com atraso ou não atuar, e também atuar quando o Utilizador não o deseje, por exemplo, se se esquecer de confirmar. A Aplicação não deve ser utilizada como único meio para pedir ajuda numa emergência.
 
@@ -18,7 +18,7 @@
 
 **7. Idade.** A Aplicação destina-se exclusivamente a pessoas maiores de idade nos termos da legislação do seu país.
 
-**8. Reembolsos e direitos do consumidor.** As compras e os reembolsos são geridos pelo Google Play ao abrigo das suas próprias políticas. Nada do disposto nos presentes termos limita os direitos que a legislação do país de residência do Utilizador lhe reconhece enquanto consumidor, incluindo, quando aplicável, a garantia legal dos conteúdos digitais.
+**8. Reembolsos e direitos do consumidor.** As compras e os reembolsos são geridos pela Loja em que o Utilizador tenha adquirido a Aplicação, ao abrigo das suas próprias políticas. Nada do disposto nos presentes termos limita os direitos que a legislação do país de residência do Utilizador lhe reconhece enquanto consumidor, incluindo, quando aplicável, a garantia legal dos conteúdos digitais.
 
 **9. Responsabilidade.** Na medida permitida por lei, o Fornecedor não responde por danos indiretos, nem pelos decorrentes de a Aplicação atuar ou deixar de atuar pelas causas indicadas na cláusula 3, nem pela perda de dados causada pelas ações configuradas pelo Utilizador, nem pelos prejuízos que este cause. O Fornecedor responde por perdas e danos em conformidade com a legislação em vigor em Espanha, em particular os artigos 1101.º e 1902.º do Código Civil espanhol.
 

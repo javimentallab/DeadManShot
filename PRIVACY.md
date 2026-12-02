@@ -6,7 +6,7 @@
 
 ## 1. Data controller
 
-The DeadManShot application (the "App") is published on Google Play by Javier Comyn Pérez, with address at calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (the "Provider"), under the developer name javimentallab. The Provider is the controller of the personal data referred to in section 7, and the User may contact the Provider at jotacomyn@gmail.com.
+The DeadManShot application (the "App") is published on Google Play, Huawei AppGallery and ONE store (collectively, the "Stores") by Javier Comyn Pérez, with address at calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (the "Provider"), under the developer name javimentallab. The Provider is the controller of the personal data referred to in section 7, and the User may contact the Provider at jotacomyn@gmail.com.
 
 ## 2. No processing of personal data in the App
 
@@ -31,11 +31,11 @@ The App stores in the device's private storage: the deadline settings; the email
 
 ## 6. Permissions
 
-The App asks the User for the notifications permission, from Android 13 onwards, for reminders, alarms and results, and for the exact alarms permission ("Alarms & reminders"), so that the deadline is kept on time. The other permissions used by the App are granted when it is installed and are listed on its Google Play page.
+The App asks the User for the notifications permission, from Android 13 onwards, for reminders, alarms and results, and for the exact alarms permission ("Alarms & reminders"), so that the deadline is kept on time. The other permissions used by the App are granted when it is installed and are listed on its page in each of the Stores.
 
 ## 7. Purchase data
 
-The App is purchased through Google Play, which handles the payment under its own terms and privacy policy. The Provider does not receive the User's payment details. For each order, Google provides the Provider with limited data, such as the order number, the date, the amount and the buyer's country.
+The App is purchased through one of the Stores, which handles the payment under its own terms and privacy policy. The Provider does not receive the User's payment details. For each order, the relevant Store provides the Provider with limited data, such as the order number, the date, the amount and the buyer's country.
 
 As required by Article 13 of Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 (General Data Protection Regulation), the following information is provided:
 

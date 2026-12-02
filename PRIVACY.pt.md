@@ -6,7 +6,7 @@
 
 ## 1. Responsável pelo tratamento
 
-A aplicação DeadManShot (a «Aplicação») é publicada no Google Play por Javier Comyn Pérez, com domicílio em calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (o «Fornecedor»), sob o nome de programador javimentallab. O Fornecedor é o responsável pelo tratamento dos dados pessoais a que se refere a secção 7, podendo o Utilizador contactá-lo através de jotacomyn@gmail.com.
+A aplicação DeadManShot (a «Aplicação») é publicada no Google Play, na Huawei AppGallery e na ONE store (conjuntamente, as «Lojas») por Javier Comyn Pérez, com domicílio em calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (o «Fornecedor»), sob o nome de programador javimentallab. O Fornecedor é o responsável pelo tratamento dos dados pessoais a que se refere a secção 7, podendo o Utilizador contactá-lo através de jotacomyn@gmail.com.
 
 ## 2. Inexistência de tratamento de dados pessoais na Aplicação
 
@@ -31,11 +31,11 @@ A Aplicação armazena no armazenamento privado do dispositivo: as definições 
 
 ## 6. Permissões
 
-A Aplicação solicita ao Utilizador a permissão de notificações, a partir do Android 13, para os lembretes, os alarmes e os resultados, e a de alarmes exatos («Alarmes e lembretes»), para que o prazo se cumpra à hora prevista. As restantes permissões utilizadas pela Aplicação são concedidas aquando da sua instalação e constam da respetiva ficha no Google Play.
+A Aplicação solicita ao Utilizador a permissão de notificações, a partir do Android 13, para os lembretes, os alarmes e os resultados, e a de alarmes exatos («Alarmes e lembretes»), para que o prazo se cumpra à hora prevista. As restantes permissões utilizadas pela Aplicação são concedidas aquando da sua instalação e constam da respetiva ficha em cada uma das Lojas.
 
 ## 7. Dados de compra
 
-A Aplicação é adquirida através do Google Play, que gere o pagamento ao abrigo dos seus próprios termos e da sua própria política de privacidade. O Fornecedor não recebe os dados de pagamento do Utilizador. Relativamente a cada encomenda, a Google fornece ao Fornecedor dados limitados, tais como o número da encomenda, a data, o montante e o país do comprador.
+A Aplicação é adquirida através de uma das Lojas, que gere o pagamento ao abrigo dos seus próprios termos e da sua própria política de privacidade. O Fornecedor não recebe os dados de pagamento do Utilizador. Relativamente a cada encomenda, a Loja correspondente fornece ao Fornecedor dados limitados, tais como o número da encomenda, a data, o montante e o país do comprador.
 
 Nos termos do artigo 13.º do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016 (Regulamento Geral sobre a Proteção de Dados), são prestadas as seguintes informações:
 
