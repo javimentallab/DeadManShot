@@ -16,8 +16,8 @@ android {
         // without a foreground service.
         minSdk = 31
         targetSdk = 36
-        versionCode = 6
-        versionName = "0.9.5"
+        versionCode = 7
+        versionName = "0.9.6"
     }
 
     // The release key lives outside the repo; keystore.properties (gitignored)
