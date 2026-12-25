@@ -18,8 +18,9 @@ So that the email does not fail when it matters, the app tells you on Home when 
 out yet with your sending account, or when the last email failed, and why. If Gmail, Yahoo or
 iCloud refuse the login, it walks you through creating the app password they need.
 
-Nothing is collected: the app only talks to the mail server and the computer you set up. See the
-[privacy policy](PRIVACY.md).
+The version on GitHub and F-Droid collects nothing: it only talks to the mail server and the computer
+you set up. The one in the app stores also connects to Google, Huawei or ONE store for the ad and the
+purchase that removes it (see [Install](#install)). More in the [privacy policy](PRIVACY.md).
 
 In English, Spanish, Catalan, Galician, Basque, Portuguese, French, German, Italian, Dutch,
 Polish, Russian, Ukrainian, Chinese, Japanese, Korean, Thai and Hindi.
@@ -30,8 +31,8 @@ Polish, Russian, Ukrainian, Chinese, Japanese, Korean, Thai and Hindi.
 ## Install
 
 - **APK** from the [latest release](https://github.com/javimentallab/DeadManShot/releases/latest).
-- Huawei AppGallery and ONE store.
-- Google Play: on its way.
+- **Google Play, Huawei AppGallery and ONE store** have a free version that shows an ad when you open it.
+  A one-off payment of € 0.99 removes the ad for good. The APK on GitHub has no ads or purchases.
 
 Android 12 or later.
 
@@ -133,8 +134,10 @@ tab shows what is missing.
 JDK 21, Android SDK 36:
 
 ```
-./gradlew testDebugUnitTest assembleDebug
+./gradlew testLibreDebugUnitTest assembleLibreDebug
 ```
+
+`libre` is the version on GitHub, without ads or purchases. `play`, `onestore` and `huawei` are the ones for the app stores.
 
 Release builds are signed when a `keystore.properties` file (not in the repository) points at
 the key.

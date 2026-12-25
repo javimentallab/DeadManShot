@@ -263,4 +263,8 @@
     <string name="mail_untested_short">ยังไม่มีการทดสอบใดสำเร็จกับบัญชีนี้ ส่งอีเมลทดสอบก่อนที่จะวางใจการแจ้งเตือน</string>
     <string name="mail_last_failed">ลองส่งครั้งล่าสุด (%1$s): %2$s</string>
     <string name="mail_last_ok">อีเมลล่าสุดส่งสำเร็จเมื่อ %s</string>
+
+    <string name="remove_ads">ลบโฆษณา · %1$s</string>
+    <string name="purchase_pending">รอการชำระเงิน โฆษณาจะหายไปเมื่อร้านค้ายืนยันแล้ว</string>
+    <string name="ad_choices">ความเป็นส่วนตัวของโฆษณา</string>
 </resources>

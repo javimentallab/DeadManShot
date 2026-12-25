@@ -277,4 +277,8 @@
     <string name="mail_untested_short">Encara no ha sortit bé cap prova amb aquest compte. Envia\'n una abans de refiar-te de l\'avís.</string>
     <string name="mail_last_failed">Últim intent, el %1$s: %2$s</string>
     <string name="mail_last_ok">L\'últim correu va sortir bé el %s.</string>
+
+    <string name="remove_ads">Treure els anuncis · %1$s</string>
+    <string name="purchase_pending">Pagament pendent. Els anuncis desapareixeran quan la botiga el confirmi.</string>
+    <string name="ad_choices">Privadesa dels anuncis</string>
 </resources>

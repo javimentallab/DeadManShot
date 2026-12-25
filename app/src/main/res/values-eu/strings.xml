@@ -270,4 +270,8 @@
     <string name="mail_untested_short">Oraindik ez da proba bat ere ondo atera kontu honekin. Bidali bat abisuaz fidatu aurretik.</string>
     <string name="mail_last_failed">Azken saiakera, %1$s: %2$s</string>
     <string name="mail_last_ok">Azken mezua ondo bidali zen: %s.</string>
+
+    <string name="remove_ads">Kendu iragarkiak · %1$s</string>
+    <string name="purchase_pending">Ordainketa zain. Iragarkiak desagertuko dira dendak berresten duenean.</string>
+    <string name="ad_choices">Iragarkien pribatutasuna</string>
 </resources>

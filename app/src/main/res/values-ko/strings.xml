@@ -263,4 +263,8 @@
     <string name="mail_untested_short">이 계정으로 성공한 테스트가 아직 없어요. 경고를 믿기 전에 한 번 보내 보세요.</string>
     <string name="mail_last_failed">마지막 시도(%1$s): %2$s</string>
     <string name="mail_last_ok">마지막 이메일은 %s에 정상적으로 전송됐어요.</string>
+
+    <string name="remove_ads">광고 제거 · %1$s</string>
+    <string name="purchase_pending">결제 대기 중입니다. 스토어에서 확인되면 광고가 사라집니다.</string>
+    <string name="ad_choices">광고 개인정보 설정</string>
 </resources>

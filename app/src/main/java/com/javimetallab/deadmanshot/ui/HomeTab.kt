@@ -134,6 +134,7 @@ fun HomeTab(
         CheckInSection(s, status)
         PermissionsCard(permissionsTick, askNotifications)
         TimingCard(s)
+        RemoveAds()
         PrivacyLink()
     }
 }

@@ -6,6 +6,7 @@ import com.javimetallab.deadmanshot.core.Status
 import com.javimetallab.deadmanshot.core.TimerState
 import com.javimetallab.deadmanshot.core.Timing
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -123,5 +124,32 @@ class TimingTest {
         val t = running(reminders = listOf(0L))
         assertEquals(start + day, Timing.nextWake(t, start))
         assertEquals(Due.Fire(FireReason.DEADLINE), Timing.due(t, start + day))
+    }
+
+    @Test fun checkInIsNotUrgentFarFromTheDeadline() {
+        assertFalse(Timing.checkInUrgent(running(), start + h))
+        assertFalse(Timing.checkInUrgent(running().copy(enabled = false), start + 10 * day))
+        assertFalse(Timing.checkInUrgent(running(pausedUntil = start + 3 * day), start + 2 * day))
+    }
+
+    @Test fun checkInIsUrgentFromTheFirstReminder() {
+        val t = running(reminders = listOf(4 * h, 5 * 60_000L))
+        assertFalse(Timing.checkInUrgent(t, start + day - 4 * h - 1))
+        assertTrue(Timing.checkInUrgent(t, start + day - 4 * h))
+        // Still urgent once the reminder has been shown, and with the deadline missed.
+        assertTrue(Timing.checkInUrgent(t.copy(remindersShown = setOf(4 * h)), start + day - 3 * h))
+        assertTrue(Timing.checkInUrgent(t, start + 2 * day))
+    }
+
+    @Test fun checkInIsUrgentNearTheDeadlineWithoutReminders() {
+        val t = running(reminders = emptyList())
+        assertFalse(Timing.checkInUrgent(t, start + day - Timing.SOON_MS - 1))
+        assertTrue(Timing.checkInUrgent(t, start + day - Timing.SOON_MS))
+    }
+
+    @Test fun checkInIsUrgentAfterFiringOrAWatchAlert() {
+        assertTrue(Timing.checkInUrgent(running(firedAt = start + day), start + 5 * day))
+        assertTrue(Timing.checkInUrgent(running().copy(pulseAlertAt = start + h), start + h))
+        assertTrue(Timing.checkInUrgent(running().copy(pulseAlertAt = start + h), start + 3 * h))
     }
 }

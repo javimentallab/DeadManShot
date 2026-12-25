@@ -46,6 +46,9 @@ object Timing {
     /** Time to press "I'm OK" after a watch alert before the switch fires. */
     const val PULSE_GRACE_MS = 10 * 60_000L
 
+    /** A deadline closer than this is "soon" even if no reminder is set. */
+    const val SOON_MS = 60 * 60_000L
+
     /** The deadline of the daily check-in, ignoring the watch. */
     fun deadline(t: TimerState): Long = max(t.baseAt, t.pausedUntil) + t.intervalMs
 
@@ -70,6 +73,18 @@ object Timing {
         t.firedAt > 0 -> Status.Fired(t.firedAt)
         t.pausedUntil > now -> Status.Paused(t.pausedUntil)
         else -> Status.Running(effectiveDeadline(t))
+    }
+
+    /**
+     * Whether the user may be opening the app to check in: the switch has fired, the watch
+     * has raised an alert, a reminder is already due, or the deadline is near. Nothing may
+     * then stand between them and the "I'm OK" button.
+     */
+    fun checkInUrgent(t: TimerState, now: Long): Boolean = when (val s = status(t, now)) {
+        is Status.Off, is Status.Paused -> false
+        is Status.Fired -> true
+        is Status.Running ->
+            s.deadline - now <= SOON_MS || deadline(t) - now <= (usableOffsets(t).maxOrNull() ?: 0L)
     }
 
     private fun pendingReminders(t: TimerState, now: Long): List<Long> {

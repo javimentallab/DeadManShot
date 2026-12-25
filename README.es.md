@@ -20,8 +20,9 @@ ninguna prueba con tu cuenta de envío, o cuando el último correo no salió, y 
 Gmail, Yahoo o iCloud rechazan el inicio de sesión, te guía para crear la contraseña de aplicación
 que piden.
 
-No recoge nada: la aplicación solo habla con el servidor de correo y el ordenador que configures.
-Consulta la [política de privacidad](PRIVACY.md).
+La versión de GitHub y F-Droid no recoge nada: solo habla con el servidor de correo y el ordenador que
+configures. La de las tiendas se conecta además a Google, Huawei u ONE store para el anuncio y la compra
+que lo quita (ver [Instalación](#instalación)). Más en la [política de privacidad](PRIVACY.es.md).
 
 En castellano, inglés, catalán, gallego, euskera, portugués, francés, alemán, italiano,
 neerlandés, polaco, ruso, ucraniano, chino, japonés, coreano, tailandés e hindi.
@@ -33,8 +34,8 @@ neerlandés, polaco, ruso, ucraniano, chino, japonés, coreano, tailandés e hin
 ## Instalación
 
 - **APK** de la [última versión](https://github.com/javimentallab/DeadManShot/releases/latest).
-- Huawei AppGallery y ONE store.
-- Google Play: en camino.
+- **Google Play, Huawei AppGallery y ONE store** tienen una versión gratuita que muestra un anuncio al abrirla.
+  Un pago único de 0,99 € lo quita para siempre. El APK de GitHub no lleva anuncios ni compras.
 
 Android 12 o posterior.
 
@@ -139,8 +140,10 @@ batería de la aplicación; la pestaña Inicio indica lo que falta.
 JDK 21, Android SDK 36:
 
 ```
-./gradlew testDebugUnitTest assembleDebug
+./gradlew testLibreDebugUnitTest assembleLibreDebug
 ```
+
+`libre` es la versión de GitHub, sin anuncios ni compras. `play`, `onestore` y `huawei` son las de las tiendas.
 
 Las versiones de publicación se firman cuando un fichero `keystore.properties` (fuera del
 repositorio) apunta a la clave.

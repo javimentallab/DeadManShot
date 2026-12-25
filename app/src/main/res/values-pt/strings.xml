@@ -277,4 +277,8 @@
     <string name="mail_untested_short">Nenhum teste deu certo ainda com esta conta. Envie um antes de confiar no aviso.</string>
     <string name="mail_last_failed">Última tentativa, em %1$s: %2$s</string>
     <string name="mail_last_ok">O último e-mail saiu corretamente em %s.</string>
+
+    <string name="remove_ads">Remover anúncios · %1$s</string>
+    <string name="purchase_pending">Pagamento pendente. Os anúncios desaparecem quando a loja o confirmar.</string>
+    <string name="ad_choices">Privacidade dos anúncios</string>
 </resources>

@@ -263,4 +263,8 @@
     <string name="mail_untested_short">このアカウントではまだテストが成功していません。通知を当てにする前に、一度送信してください。</string>
     <string name="mail_last_failed">前回の試行（%1$s）：%2$s</string>
     <string name="mail_last_ok">前回のメールは %s に正常に送信されました。</string>
+
+    <string name="remove_ads">広告を削除 · %1$s</string>
+    <string name="purchase_pending">お支払いの処理中です。ストアで確認されると広告が消えます。</string>
+    <string name="ad_choices">広告のプライバシー設定</string>
 </resources>

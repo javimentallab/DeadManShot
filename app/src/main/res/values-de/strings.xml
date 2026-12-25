@@ -270,4 +270,8 @@
     <string name="mail_untested_short">Mit diesem Konto wurde noch kein Test erfolgreich gesendet. Sende einen, bevor du dich auf die Warnung verlässt.</string>
     <string name="mail_last_failed">Letzter Versuch am %1$s: %2$s</string>
     <string name="mail_last_ok">Die letzte E-Mail wurde am %s erfolgreich gesendet.</string>
+
+    <string name="remove_ads">Werbung entfernen · %1$s</string>
+    <string name="purchase_pending">Zahlung ausstehend. Die Werbung verschwindet, sobald der Store sie bestätigt.</string>
+    <string name="ad_choices">Datenschutz bei Werbung</string>
 </resources>

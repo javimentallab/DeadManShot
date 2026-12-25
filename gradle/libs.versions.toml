@@ -7,6 +7,13 @@ activityCompose = "1.9.3"
 composeBom = "2024.12.01"
 work = "2.10.0"
 jsch = "0.2.21"
+admob = "24.8.0"
+ump = "4.0.0"
+playBilling = "8.3.0"
+onestoreIap = "21.04.00"
+petalAds = "13.4.92.300"
+petalConsent = "3.4.92.300"
+huaweiIap = "6.16.6.306"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -23,6 +30,14 @@ androidx-material-icons-extended = { group = "androidx.compose.material", name =
 androidx-work-runtime-ktx = { group = "androidx.work", name = "work-runtime-ktx", version.ref = "work" }
 
 jsch = { group = "com.github.mwiede", name = "jsch", version.ref = "jsch" }
+
+admob = { group = "com.google.android.gms", name = "play-services-ads", version.ref = "admob" }
+ump = { group = "com.google.android.ump", name = "user-messaging-platform", version.ref = "ump" }
+play-billing = { group = "com.android.billingclient", name = "billing", version.ref = "playBilling" }
+onestore-iap = { group = "com.onestorecorp.sdk", name = "sdk-iap", version.ref = "onestoreIap" }
+petal-ads = { group = "com.huawei.hms", name = "ads-lite", version.ref = "petalAds" }
+petal-consent = { group = "com.huawei.hms", name = "ads-consent", version.ref = "petalConsent" }
+huawei-iap = { group = "com.huawei.hms", name = "iap", version.ref = "huaweiIap" }
 
 junit = { group = "junit", name = "junit", version = "4.13.2" }
 

@@ -284,4 +284,8 @@
     <string name="mail_untested_short">С этой учётной записью ещё ни один тест не прошёл. Отправьте тест, прежде чем полагаться на предупреждение.</string>
     <string name="mail_last_failed">Последняя попытка (%1$s): %2$s</string>
     <string name="mail_last_ok">Последнее письмо успешно ушло: %s.</string>
+
+    <string name="remove_ads">Убрать рекламу · %1$s</string>
+    <string name="purchase_pending">Платёж обрабатывается. Реклама исчезнет, когда магазин его подтвердит.</string>
+    <string name="ad_choices">Конфиденциальность рекламы</string>
 </resources>

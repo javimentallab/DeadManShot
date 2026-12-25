@@ -277,4 +277,8 @@
     <string name="mail_untested_short">Aucun test n’est encore parti avec ce compte. Envoyez-en un avant de vous fier à l’alerte.</string>
     <string name="mail_last_failed">Dernière tentative, le %1$s : %2$s</string>
     <string name="mail_last_ok">Le dernier e-mail est bien parti le %s.</string>
+
+    <string name="remove_ads">Supprimer les pubs · %1$s</string>
+    <string name="purchase_pending">Paiement en attente. Les publicités disparaîtront quand la boutique l’aura confirmé.</string>
+    <string name="ad_choices">Confidentialité des publicités</string>
 </resources>

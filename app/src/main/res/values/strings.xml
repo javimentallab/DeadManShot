@@ -278,4 +278,9 @@
     <string name="mail_untested_short">No test has gone out yet with this account. Send one before relying on the alert.</string>
     <string name="mail_last_failed">Last attempt, on %1$s: %2$s</string>
     <string name="mail_last_ok">The last email went out fine on %s.</string>
+
+    <!-- The purchase that removes the ads, only in the builds for the stores -->
+    <string name="remove_ads">Remove ads · %1$s</string>
+    <string name="purchase_pending">Payment pending. The ads will go away when the store confirms it.</string>
+    <string name="ad_choices">Ad privacy choices</string>
 </resources>

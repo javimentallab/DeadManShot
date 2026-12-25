@@ -270,4 +270,8 @@
     <string name="mail_untested_short">इस खाते से अभी तक कोई टेस्ट सफल नहीं हुआ। चेतावनी पर भरोसा करने से पहले एक भेजें।</string>
     <string name="mail_last_failed">पिछली कोशिश, %1$s: %2$s</string>
     <string name="mail_last_ok">पिछला ईमेल %s को सफलतापूर्वक गया।</string>
+
+    <string name="remove_ads">विज्ञापन हटाएँ · %1$s</string>
+    <string name="purchase_pending">भुगतान लंबित है। स्टोर की पुष्टि के बाद विज्ञापन हट जाएँगे।</string>
+    <string name="ad_choices">विज्ञापन गोपनीयता विकल्प</string>
 </resources>

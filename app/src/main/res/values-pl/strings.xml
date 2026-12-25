@@ -284,4 +284,8 @@
     <string name="mail_untested_short">Z tym kontem żaden test jeszcze się nie udał. Wyślij go, zanim zaufasz ostrzeżeniu.</string>
     <string name="mail_last_failed">Ostatnia próba (%1$s): %2$s</string>
     <string name="mail_last_ok">Ostatni e-mail został wysłany poprawnie: %s.</string>
+
+    <string name="remove_ads">Usuń reklamy · %1$s</string>
+    <string name="purchase_pending">Płatność w toku. Reklamy znikną, gdy sklep ją potwierdzi.</string>
+    <string name="ad_choices">Prywatność reklam</string>
 </resources>

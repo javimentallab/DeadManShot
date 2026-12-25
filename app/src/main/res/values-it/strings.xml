@@ -277,4 +277,8 @@
     <string name="mail_untested_short">Nessuna prova è ancora andata a buon fine con questo account. Inviane una prima di fidarti dell’avviso.</string>
     <string name="mail_last_failed">Ultimo tentativo, il %1$s: %2$s</string>
     <string name="mail_last_ok">L’ultima email è partita correttamente il %s.</string>
+
+    <string name="remove_ads">Rimuovi annunci · %1$s</string>
+    <string name="purchase_pending">Pagamento in sospeso. Gli annunci spariranno quando lo store lo confermerà.</string>
+    <string name="ad_choices">Privacy degli annunci</string>
 </resources>
