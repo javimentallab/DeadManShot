@@ -34,8 +34,9 @@ neerlandés, polaco, ruso, ucraniano, chino, japonés, coreano, tailandés e hin
 ## Instalación
 
 - **APK** de la [última versión](https://github.com/javimentallab/DeadManShot/releases/latest).
-- **Google Play, Huawei AppGallery y ONE store** tienen una versión gratuita que muestra un anuncio al abrirla.
-  Un pago único de 0,99 € lo quita para siempre. El APK de GitHub no lleva anuncios ni compras.
+- **Google Play** tiene una versión gratuita que muestra un anuncio al abrirla. Un pago único de 0,99 €
+  lo quita para siempre. En Huawei AppGallery y ONE store, próximamente.
+  El APK de GitHub no lleva anuncios ni compras.
 
 Android 12 o posterior.
 

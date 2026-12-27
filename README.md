@@ -31,8 +31,9 @@ Polish, Russian, Ukrainian, Chinese, Japanese, Korean, Thai and Hindi.
 ## Install
 
 - **APK** from the [latest release](https://github.com/javimentallab/DeadManShot/releases/latest).
-- **Google Play, Huawei AppGallery and ONE store** have a free version that shows an ad when you open it.
-  A one-off payment of € 0.99 removes the ad for good. The APK on GitHub has no ads or purchases.
+- **Google Play** has a free version that shows an ad when you open it. A one-off payment of € 0.99
+  removes the ad for good. Huawei AppGallery and ONE store: on their way.
+  The APK on GitHub has no ads or purchases.
 
 Android 12 or later.
 
