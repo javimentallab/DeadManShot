@@ -50,6 +50,9 @@ Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
   Guava ListenableFuture, Copyright The Guava Authors
   https://github.com/google/guava
 
+  JSpecify, Copyright The JSpecify Authors
+  https://github.com/jspecify/jspecify
+
 JSch (com.github.mwiede:jsch 0.2.21), SSH client
 https://github.com/mwiede/jsch
 

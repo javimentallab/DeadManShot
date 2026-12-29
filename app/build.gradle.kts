@@ -17,8 +17,8 @@ android {
         // without a foreground service.
         minSdk = 31
         targetSdk = 36
-        versionCode = 11
-        versionName = "0.9.8"
+        versionCode = 12
+        versionName = "0.9.9"
     }
 
     // The release key lives outside the repo; keystore.properties (gitignored)
@@ -149,6 +149,11 @@ dependencies {
     implementation(libs.androidx.work.runtime.ktx)
     implementation(libs.jsch)
 
+    // AdMob asks for Guava 31.1, with known vulnerabilities; this version wins over it.
+    constraints {
+        "playImplementation"(libs.guava)
+        "onestoreImplementation"(libs.guava)
+    }
     "playImplementation"(libs.admob)
     "playImplementation"(libs.ump)
     "playImplementation"(libs.play.billing)
